@@ -1013,3 +1013,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T17:29:23+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T17:29:10Z,h2h,Bayer Leverkusen,,3.27
 2026-11-29T17:29:23+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T17:29:10Z,h2h,Borussia Dortmund,,2.1
 2026-11-29T17:29:23+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T17:29:10Z,h2h,Draw,,4.09
+2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,AS Monaco,,3.19
+2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,Lyon,,2.33
+2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,Draw,,3.53
