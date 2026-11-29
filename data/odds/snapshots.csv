@@ -6409,3 +6409,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T15:28:58+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T15:28:50Z,h2h,Augsburg,,3.45
 2026-11-29T15:28:58+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T15:28:50Z,h2h,TSG Hoffenheim,,1.8
 2026-11-29T15:28:58+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T15:28:50Z,h2h,Draw,,4.2
+2026-11-29T16:29:11+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,draftkings,2026-11-29T16:27:05Z,h2h,Celta Vigo,,2.55
+2026-11-29T16:29:11+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,draftkings,2026-11-29T16:27:05Z,h2h,Villarreal,,2.75
+2026-11-29T16:29:11+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,draftkings,2026-11-29T16:27:05Z,h2h,Draw,,3.45
