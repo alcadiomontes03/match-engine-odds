@@ -6397,3 +6397,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T13:27:54Z,h2h,RB Leipzig,,2.45
 2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T13:27:54Z,h2h,SC Freiburg,,2.55
 2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T13:27:54Z,h2h,Draw,,3.6
+2026-11-29T14:18:42+00:00,late,LaLiga,69fc06d019491be2aa1bf69b8f8041e3,2026-11-29T15:15:00Z,Deportivo La Coruña,Barcelona,draftkings,2026-11-29T14:18:13Z,h2h,Barcelona,,1.24
+2026-11-29T14:18:42+00:00,late,LaLiga,69fc06d019491be2aa1bf69b8f8041e3,2026-11-29T15:15:00Z,Deportivo La Coruña,Barcelona,draftkings,2026-11-29T14:18:13Z,h2h,Deportivo La Coruña,,10.0
+2026-11-29T14:18:42+00:00,late,LaLiga,69fc06d019491be2aa1bf69b8f8041e3,2026-11-29T15:15:00Z,Deportivo La Coruña,Barcelona,draftkings,2026-11-29T14:18:13Z,h2h,Draw,,7.0
