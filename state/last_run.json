@@ -1,35 +1,35 @@
 {
- "utc": "2026-11-29T19:00:03+00:00",
+ "utc": "2026-11-29T22:42:29+00:00",
  "markets": "h2h",
  "bookmakers": "draftkings",
  "leagues": {
   "PL": {
-   "events_from_api": 10,
-   "after_team_filter": 10,
+   "events_from_api": 20,
+   "after_team_filter": 20,
    "team_filter": [],
-   "due_weekly": 10,
+   "due_weekly": 20,
    "weekly_done": true,
    "due_late": 0
   },
   "LaLiga": {
-   "events_from_api": 15,
-   "after_team_filter": 15,
+   "events_from_api": 23,
+   "after_team_filter": 23,
    "team_filter": [],
    "due_weekly": 12,
    "weekly_done": true,
-   "due_late": 1
+   "due_late": 0
   },
   "Bundesliga": {
-   "events_from_api": 10,
-   "after_team_filter": 10,
+   "events_from_api": 18,
+   "after_team_filter": 18,
    "team_filter": [],
    "due_weekly": 9,
    "weekly_done": true,
    "due_late": 0
   },
   "Ligue1": {
-   "events_from_api": 10,
-   "after_team_filter": 10,
+   "events_from_api": 18,
+   "after_team_filter": 18,
    "team_filter": [],
    "due_weekly": 9,
    "weekly_done": true,
