@@ -6325,3 +6325,27 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-28T18:57:13+00:00,late,LaLiga,c99772cba1418e72f2eded26e4afeb59,2026-11-28T20:00:00Z,Real Madrid,Alavés,draftkings,2026-11-28T18:56:15Z,h2h,Alavés,,17.0
 2026-11-28T18:57:13+00:00,late,LaLiga,c99772cba1418e72f2eded26e4afeb59,2026-11-28T20:00:00Z,Real Madrid,Alavés,draftkings,2026-11-28T18:56:15Z,h2h,Real Madrid,,1.13
 2026-11-28T18:57:13+00:00,late,LaLiga,c99772cba1418e72f2eded26e4afeb59,2026-11-28T20:00:00Z,Real Madrid,Alavés,draftkings,2026-11-28T18:56:15Z,h2h,Draw,,9.0
+2026-11-29T07:06:20+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,draftkings,2026-11-29T07:05:49Z,h2h,Everton,,4.7
+2026-11-29T07:06:20+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,draftkings,2026-11-29T07:05:49Z,h2h,Liverpool,,1.71
+2026-11-29T07:06:20+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,draftkings,2026-11-29T07:05:49Z,h2h,Draw,,3.95
+2026-11-29T07:06:20+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T07:05:49Z,h2h,Bournemouth,,2.45
+2026-11-29T07:06:20+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T07:05:49Z,h2h,Fulham,,2.9
+2026-11-29T07:06:20+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T07:05:49Z,h2h,Draw,,3.45
+2026-11-29T07:06:20+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T07:05:49Z,h2h,Brighton and Hove Albion,,1.53
+2026-11-29T07:06:20+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T07:05:49Z,h2h,Newcastle United,,5.75
+2026-11-29T07:06:20+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T07:05:49Z,h2h,Draw,,4.6
+2026-11-29T07:06:20+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T07:05:49Z,h2h,Crystal Palace,,1.95
+2026-11-29T07:06:20+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T07:05:49Z,h2h,Hull City,,3.75
+2026-11-29T07:06:20+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T07:05:49Z,h2h,Draw,,3.65
+2026-11-29T07:06:20+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T07:05:49Z,h2h,Sunderland,,4.1
+2026-11-29T07:06:20+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T07:05:49Z,h2h,Tottenham Hotspur,,1.91
+2026-11-29T07:06:20+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T07:05:49Z,h2h,Draw,,3.5
+2026-11-29T07:06:20+00:00,late,LaLiga,1ab9541320cecbe9f043565fd4a141e0,2026-11-29T13:00:00Z,Valencia,CA Osasuna,draftkings,2026-11-29T07:05:54Z,h2h,CA Osasuna,,3.6
+2026-11-29T07:06:20+00:00,late,LaLiga,1ab9541320cecbe9f043565fd4a141e0,2026-11-29T13:00:00Z,Valencia,CA Osasuna,draftkings,2026-11-29T07:05:54Z,h2h,Valencia,,2.15
+2026-11-29T07:06:20+00:00,late,LaLiga,1ab9541320cecbe9f043565fd4a141e0,2026-11-29T13:00:00Z,Valencia,CA Osasuna,draftkings,2026-11-29T07:05:54Z,h2h,Draw,,3.2
+2026-11-29T07:06:20+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T07:05:26Z,h2h,RB Leipzig,,2.45
+2026-11-29T07:06:20+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T07:05:26Z,h2h,SC Freiburg,,2.5
+2026-11-29T07:06:20+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,draftkings,2026-11-29T07:05:26Z,h2h,Draw,,3.6
+2026-11-29T07:06:20+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T07:05:12Z,h2h,Auxerre,,3.7
+2026-11-29T07:06:20+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T07:05:12Z,h2h,Marseille,,1.95
+2026-11-29T07:06:20+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T07:05:12Z,h2h,Draw,,3.8
