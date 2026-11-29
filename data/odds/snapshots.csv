@@ -6382,3 +6382,15 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Auxerre,,3.8
 2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Marseille,,1.91
 2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Draw,,3.8
+2026-11-29T13:08:21+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T13:08:01Z,h2h,Bournemouth,,2.5
+2026-11-29T13:08:21+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T13:08:01Z,h2h,Fulham,,2.85
+2026-11-29T13:08:21+00:00,late,PL,56ea91809ff11d3a67557a21b3371cb9,2026-11-29T14:05:00Z,Fulham,Bournemouth,draftkings,2026-11-29T13:08:01Z,h2h,Draw,,3.4
+2026-11-29T13:08:21+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T13:08:01Z,h2h,Brighton and Hove Albion,,1.61
+2026-11-29T13:08:21+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T13:08:01Z,h2h,Newcastle United,,5.0
+2026-11-29T13:08:21+00:00,late,PL,e9c2b74ecaafd494e3b2d8521b52216a,2026-11-29T14:05:00Z,Brighton and Hove Albion,Newcastle United,draftkings,2026-11-29T13:08:01Z,h2h,Draw,,4.4
+2026-11-29T13:08:21+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T13:08:01Z,h2h,Crystal Palace,,1.95
+2026-11-29T13:08:21+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T13:08:01Z,h2h,Hull City,,3.95
+2026-11-29T13:08:21+00:00,late,PL,e12585885a7f135127f276b7f1ecdf89,2026-11-29T14:05:00Z,Crystal Palace,Hull City,draftkings,2026-11-29T13:08:01Z,h2h,Draw,,3.6
+2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T13:08:01Z,h2h,Sunderland,,4.0
+2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T13:08:01Z,h2h,Tottenham Hotspur,,1.95
+2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,draftkings,2026-11-29T13:08:01Z,h2h,Draw,,3.4
