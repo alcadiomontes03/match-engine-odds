@@ -6379,3 +6379,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T12:07:45+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,draftkings,2026-11-29T12:06:50Z,h2h,Real Sociedad,,2.15
 2026-11-29T12:07:45+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,draftkings,2026-11-29T12:06:50Z,h2h,Sevilla,,3.35
 2026-11-29T12:07:45+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,draftkings,2026-11-29T12:06:50Z,h2h,Draw,,3.55
+2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Auxerre,,3.8
+2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Marseille,,1.91
+2026-11-29T12:58:05+00:00,late,Ligue1,a370db12aaff183a94f8e9a6acb6d4c9,2026-11-29T14:00:00Z,Auxerre,Marseille,draftkings,2026-11-29T12:57:16Z,h2h,Draw,,3.8
