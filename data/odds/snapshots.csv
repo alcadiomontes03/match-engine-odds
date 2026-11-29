@@ -6355,3 +6355,9 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T08:16:48+00:00,late,Ligue1,71c08940a73e9f42d503449f052a1bdf,2026-11-29T16:15:00Z,Toulouse,Rennes,draftkings,2026-11-29T08:16:14Z,h2h,Rennes,,3.0
 2026-11-29T08:16:48+00:00,late,Ligue1,71c08940a73e9f42d503449f052a1bdf,2026-11-29T16:15:00Z,Toulouse,Rennes,draftkings,2026-11-29T08:16:14Z,h2h,Toulouse,,2.25
 2026-11-29T08:16:48+00:00,late,Ligue1,71c08940a73e9f42d503449f052a1bdf,2026-11-29T16:15:00Z,Toulouse,Rennes,draftkings,2026-11-29T08:16:14Z,h2h,Draw,,3.75
+2026-11-29T08:36:56+00:00,late,PL,d20ede55e54ed7b55fdc36ca373727c0,2026-11-29T16:30:00Z,Arsenal,Manchester City,draftkings,2026-11-29T08:36:01Z,h2h,Arsenal,,2.0
+2026-11-29T08:36:56+00:00,late,PL,d20ede55e54ed7b55fdc36ca373727c0,2026-11-29T16:30:00Z,Arsenal,Manchester City,draftkings,2026-11-29T08:36:01Z,h2h,Manchester City,,3.55
+2026-11-29T08:36:56+00:00,late,PL,d20ede55e54ed7b55fdc36ca373727c0,2026-11-29T16:30:00Z,Arsenal,Manchester City,draftkings,2026-11-29T08:36:01Z,h2h,Draw,,3.75
+2026-11-29T08:36:56+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T08:36:11Z,h2h,Augsburg,,3.65
+2026-11-29T08:36:56+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T08:36:11Z,h2h,TSG Hoffenheim,,1.74
+2026-11-29T08:36:56+00:00,late,Bundesliga,98dc79e39433bb4c59bf9753e35a5cdf,2026-11-29T16:30:00Z,TSG Hoffenheim,Augsburg,draftkings,2026-11-29T08:36:11Z,h2h,Draw,,4.3
