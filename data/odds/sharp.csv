@@ -1016,3 +1016,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,AS Monaco,,3.19
 2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,Lyon,,2.33
 2026-11-29T18:49:46+00:00,late,Ligue1,ca8aa566e27e1d05b47e8151b2066f9a,2026-11-29T19:45:00Z,Lyon,AS Monaco,pinnacle,2026-11-29T18:49:15Z,h2h,Draw,,3.53
+2026-11-29T19:00:03+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,pinnacle,2026-11-29T18:59:59Z,h2h,Real Sociedad,,2.19
+2026-11-29T19:00:03+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,pinnacle,2026-11-29T18:59:59Z,h2h,Sevilla,,3.43
+2026-11-29T19:00:03+00:00,late,LaLiga,f892ea6d5eca105c36ca9468b12857f2,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,pinnacle,2026-11-29T18:59:59Z,h2h,Draw,,3.63
