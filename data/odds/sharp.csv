@@ -962,3 +962,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T09:37:06+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,pinnacle,2026-11-29T09:36:43Z,h2h,Celta Vigo,,2.71
 2026-11-29T09:37:06+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,pinnacle,2026-11-29T09:36:43Z,h2h,Villarreal,,2.69
 2026-11-29T09:37:06+00:00,late,LaLiga,20c78c2ef75c4a6d7f4af81dd32e97cd,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,pinnacle,2026-11-29T09:36:43Z,h2h,Draw,,3.52
+2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Bayer Leverkusen,,3.15
+2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Borussia Dortmund,,2.16
+2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Draw,,4.09
