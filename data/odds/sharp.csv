@@ -965,3 +965,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Bayer Leverkusen,,3.15
 2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Borussia Dortmund,,2.16
 2026-11-29T10:37:17+00:00,late,Bundesliga,98415e21c147d701bd81e70b1af0f3a7,2026-11-29T18:30:00Z,Borussia Dortmund,Bayer Leverkusen,pinnacle,2026-11-29T10:37:08Z,h2h,Draw,,4.09
+2026-11-29T10:57:24+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,pinnacle,2026-11-29T10:57:16Z,h2h,Everton,,4.85
+2026-11-29T10:57:24+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,pinnacle,2026-11-29T10:57:16Z,h2h,Liverpool,,1.75
+2026-11-29T10:57:24+00:00,late,PL,f45e9062c2f755b977c98d496c22697b,2026-11-29T12:00:00Z,Everton,Liverpool,pinnacle,2026-11-29T10:57:16Z,h2h,Draw,,3.99
