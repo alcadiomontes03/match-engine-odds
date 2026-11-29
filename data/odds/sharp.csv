@@ -992,3 +992,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,pinnacle,2026-11-29T13:07:59Z,h2h,Sunderland,,4.15
 2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,pinnacle,2026-11-29T13:07:59Z,h2h,Tottenham Hotspur,,2.0
 2026-11-29T13:08:21+00:00,late,PL,09bb0ba9a9025d64fed410375c0c8f80,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,pinnacle,2026-11-29T13:07:59Z,h2h,Draw,,3.5
+2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,pinnacle,2026-11-29T13:27:53Z,h2h,RB Leipzig,,2.69
+2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,pinnacle,2026-11-29T13:27:53Z,h2h,SC Freiburg,,2.58
+2026-11-29T13:28:29+00:00,late,Bundesliga,2aa9aa95157eb36fed45135c995cdd80,2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,pinnacle,2026-11-29T13:27:53Z,h2h,Draw,,3.76
