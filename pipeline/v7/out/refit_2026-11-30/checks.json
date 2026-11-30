@@ -1,0 +1,257 @@
+{
+ "E0": {
+  "ok": true,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": true,
+    "detail": "all played matches have results"
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.197"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "0.982"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.553"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.062 over 27 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.80, actual 2.79 over 70 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 0.9816660242086988,
+  "home_adv": 0.1965696531480812,
+  "rho": -0.05,
+  "n_matches": 1131,
+  "n_extra": 0,
+  "fd_last": "2026-11-29",
+  "n_market_target": 1131,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Coventry",
+   "Hull",
+   "Ipswich"
+  ]
+ },
+ "SP1": {
+  "ok": true,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": true,
+    "detail": "all played matches have results"
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.276"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.043"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.852"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.050 over 29 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.94, actual 2.87 over 69 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0426348383557595,
+  "home_adv": 0.2755287966582411,
+  "rho": -0.05,
+  "n_matches": 1141,
+  "n_extra": 0,
+  "fd_last": "2026-11-29",
+  "n_market_target": 1141,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "La Coruna",
+   "Malaga",
+   "Santander"
+  ]
+ },
+ "D1": {
+  "ok": true,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": true,
+    "detail": "all played matches have results"
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.231"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.056"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.812"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.056 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.42, actual 3.27 over 63 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0557860563012824,
+  "home_adv": 0.2308561086340589,
+  "rho": -0.05,
+  "n_matches": 909,
+  "n_extra": 0,
+  "fd_last": "2026-11-29",
+  "n_market_target": 909,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Elversberg",
+   "Paderborn",
+   "Schalke 04"
+  ]
+ },
+ "F1": {
+  "ok": true,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": true,
+    "detail": "all played matches have results"
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.192"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.045"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.744"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.045 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.01, actual 3.13 over 63 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0450999601702136,
+  "home_adv": 0.19237882270140597,
+  "rho": -0.05,
+  "n_matches": 912,
+  "n_extra": 0,
+  "fd_last": "2026-11-29",
+  "n_market_target": 912,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Le Mans",
+   "Troyes"
+  ]
+ }
+}
