@@ -67,6 +67,8 @@
   "commence": "2026-12-02T20:15:00Z",
   "comp": "PL",
   "home": "Newcastle United",
+  "late": "2026-12-02T18:25:56+00:00",
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "10abd18165c999264777913e42c9f96c": {
@@ -74,6 +76,9 @@
   "commence": "2026-12-02T19:30:00Z",
   "comp": "PL",
   "home": "Manchester City",
+  "late": "2026-12-02T18:25:56+00:00",
+  "late_final": true,
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "12002f6f804a122db48271ff05be03c0": {
@@ -152,6 +157,8 @@
   "commence": "2026-12-02T20:15:00Z",
   "comp": "PL",
   "home": "Aston Villa",
+  "late": "2026-12-02T18:25:56+00:00",
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "219b1f7a6a968c14cb9777d7b994cdb9": {
@@ -192,6 +199,8 @@
   "commence": "2026-12-02T20:15:00Z",
   "comp": "PL",
   "home": "Bournemouth",
+  "late": "2026-12-02T18:25:56+00:00",
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "2aa9aa95157eb36fed45135c995cdd80": {
@@ -318,6 +327,9 @@
   "commence": "2026-12-02T19:30:00Z",
   "comp": "PL",
   "home": "Hull City",
+  "late": "2026-12-02T18:25:56+00:00",
+  "late_final": true,
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "4c08b213ed416e8f41e038f42a42b962": {
@@ -415,6 +427,8 @@
   "commence": "2026-12-02T20:15:00Z",
   "comp": "PL",
   "home": "Brentford",
+  "late": "2026-12-02T18:25:56+00:00",
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "651c1847b5cdcc85e60a140edd2282c4": {
@@ -509,6 +523,9 @@
   "commence": "2026-12-02T19:30:00Z",
   "comp": "PL",
   "home": "Chelsea",
+  "late": "2026-12-02T18:25:56+00:00",
+  "late_final": true,
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "88d35821624d281c227d9e8d6aa4e2b8": {
@@ -570,6 +587,9 @@
   "commence": "2026-12-02T19:30:00Z",
   "comp": "PL",
   "home": "Liverpool",
+  "late": "2026-12-02T18:25:56+00:00",
+  "late_final": true,
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "9718f9ea901236855faf57f77a0bd5b3": {
@@ -683,21 +703,21 @@
   "empty:btts:Ligue1": 0,
   "empty:btts:PL": 0,
   "empty:spreads:Bundesliga": 1,
-  "empty:spreads:LaLiga": 1,
+  "empty:spreads:LaLiga": 2,
   "empty:spreads:Ligue1": 1,
   "empty:spreads:PL": 0,
   "empty:totals:Bundesliga": 1,
-  "empty:totals:LaLiga": 1,
+  "empty:totals:LaLiga": 2,
   "empty:totals:Ligue1": 1,
   "empty:totals:PL": 0,
   "none:spreads:Bundesliga": "2026-W45",
   "none:spreads:LaLiga": "2026-W45",
   "none:spreads:Ligue1": "2026-W45",
-  "none:spreads:PL": "2026-W45",
+  "none:spreads:PL": "2026-W49",
   "none:totals:Bundesliga": "2026-W45",
   "none:totals:LaLiga": "2026-W45",
   "none:totals:Ligue1": "2026-W45",
-  "none:totals:PL": "2026-W45",
+  "none:totals:PL": "2026-W49",
   "weekly:Bundesliga": "2026-W49",
   "weekly:Championship": "2026-W39",
   "weekly:LaLiga": "2026-W49",
@@ -811,6 +831,8 @@
   "commence": "2026-12-02T20:30:00Z",
   "comp": "LaLiga",
   "home": "Barcelona",
+  "late": "2026-12-02T18:25:56+00:00",
+  "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "b8d6ab6ecc8bb356c6335d3f417d0ecf": {

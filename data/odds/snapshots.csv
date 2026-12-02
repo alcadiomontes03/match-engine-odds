@@ -6577,3 +6577,240 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-11-30T19:01:34+00:00,late,LaLiga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,Espanyol,Getafe,draftkings,2026-11-30T19:01:10Z,h2h,Espanyol,,2.1
 2026-11-30T19:01:34+00:00,late,LaLiga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,Espanyol,Getafe,draftkings,2026-11-30T19:01:10Z,h2h,Getafe,,4.0
 2026-11-30T19:01:34+00:00,late,LaLiga,b648a7246af1d3a839b0fcd212849a7c,2026-11-30T20:00:00Z,Espanyol,Getafe,draftkings,2026-11-30T19:01:10Z,h2h,Draw,,3.1
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,2026-12-02T18:25:21Z,h2h,Chelsea,,1.67
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,2026-12-02T18:25:21Z,h2h,Crystal Palace,,4.7
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,4.2
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,2026-12-02T18:25:21Z,h2h,Hull City,,4.1
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,2026-12-02T18:25:21Z,h2h,Nottingham Forest,,1.91
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,3.5
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,2026-12-02T18:25:21Z,h2h,Leeds United,,5.25
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,2026-12-02T18:25:21Z,h2h,Manchester City,,1.62
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,4.2
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,2026-12-02T18:25:21Z,h2h,Liverpool,,1.32
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,2026-12-02T18:25:21Z,h2h,Sunderland,,10.0
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,5.25
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,2026-12-02T18:25:21Z,h2h,Arsenal,,2.0
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,2026-12-02T18:25:21Z,h2h,Brentford,,3.75
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,3.6
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,2026-12-02T18:25:21Z,h2h,Aston Villa,,1.95
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,2026-12-02T18:25:21Z,h2h,Everton,,3.95
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,3.65
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,2026-12-02T18:25:21Z,h2h,Bournemouth,,2.15
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,2026-12-02T18:25:21Z,h2h,Brighton and Hove Albion,,3.3
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,3.5
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T18:25:21Z,h2h,Manchester United,,2.75
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T18:25:21Z,h2h,Newcastle United,,2.4
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T18:25:21Z,h2h,Draw,,3.75
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Chelsea,-1.25,2.25
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Chelsea,-1.0,2.0
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Chelsea,-0.75,1.74
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Chelsea,-0.5,1.59
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Crystal Palace,1.25,1.57
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Crystal Palace,1.0,1.74
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Crystal Palace,0.75,2.0
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_spreads,Crystal Palace,0.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,0.5,1.01
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,1.5,1.15
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,2.5,1.51
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,3.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,4.5,3.85
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,5.5,7.0
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Over,6.5,13.0
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,0.5,16.0
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,1.5,5.25
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,2.5,2.55
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,3.5,1.65
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,4.5,1.26
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,5.5,1.1
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,alternate_totals,Under,6.5,1.03
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,btts,Yes,,1.54
+2026-12-02T18:25:56+00:00,late,PL,836ad618789e171f7357649ce8e62b49,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,draftkings,,btts,No,,2.45
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Hull City,0.25,2.15
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Hull City,0.5,1.83
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Hull City,0.75,1.62
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Hull City,1.0,1.41
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Nottingham Forest,-0.25,1.62
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Nottingham Forest,-0.5,1.83
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Nottingham Forest,-0.75,2.15
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_spreads,Nottingham Forest,-1.0,2.7
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,0.5,1.06
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,1.5,1.35
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,2.5,2.05
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,3.5,3.65
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,4.5,7.0
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Over,5.5,14.0
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,0.5,9.5
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,1.5,3.25
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,2.5,1.8
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,3.5,1.29
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,4.5,1.1
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,alternate_totals,Under,5.5,1.02
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,btts,Yes,,1.87
+2026-12-02T18:25:56+00:00,late,PL,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,draftkings,,btts,No,,1.91
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Leeds United,1.25,1.57
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Leeds United,1.0,1.77
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Leeds United,0.75,2.0
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Leeds United,0.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Manchester City,-1.25,2.25
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Manchester City,-1.0,1.95
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Manchester City,-0.75,1.71
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_spreads,Manchester City,-0.5,1.57
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,0.5,1.02
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,1.5,1.21
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,2.5,1.67
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,3.5,2.6
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,4.5,4.7
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,5.5,9.0
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Over,6.5,16.0
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,0.5,13.0
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,1.5,4.5
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,2.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,3.5,1.5
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,4.5,1.19
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,5.5,1.06
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,alternate_totals,Under,6.5,1.01
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,btts,Yes,,1.67
+2026-12-02T18:25:56+00:00,late,PL,10abd18165c999264777913e42c9f96c,2026-12-02T19:30:00Z,Manchester City,Leeds United,draftkings,,btts,No,,2.2
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Liverpool,-1.75,2.15
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Liverpool,-1.5,1.91
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Liverpool,-1.25,1.69
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Liverpool,-1.0,1.47
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Sunderland,1.75,1.62
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Sunderland,1.5,1.8
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Sunderland,1.25,2.05
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_spreads,Sunderland,1.0,2.55
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,0.5,1.03
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,1.5,1.21
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,2.5,1.65
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,3.5,2.65
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,4.5,4.8
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,5.5,9.0
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Over,6.5,17.0
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,0.5,13.0
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,1.5,4.4
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,2.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,3.5,1.49
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,4.5,1.19
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,5.5,1.06
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,alternate_totals,Under,6.5,1.01
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,btts,Yes,,2.0
+2026-12-02T18:25:56+00:00,late,PL,9629fcc970336d106d144eaa25cec853,2026-12-02T19:30:00Z,Liverpool,Sunderland,draftkings,,btts,No,,1.8
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Arsenal,0.0,1.43
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Arsenal,-0.25,1.67
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Arsenal,-0.5,1.91
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Arsenal,-0.75,2.2
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Brentford,0.0,2.6
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Brentford,0.25,2.05
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Brentford,0.5,1.8
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_spreads,Brentford,0.75,1.61
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,0.5,1.04
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,1.5,1.26
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,2.5,1.8
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,3.5,3.0
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,4.5,5.75
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Over,5.5,11.0
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,0.5,11.0
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,1.5,3.85
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,2.5,2.0
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,3.5,1.39
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,4.5,1.14
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,alternate_totals,Under,5.5,1.04
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,btts,Yes,,1.67
+2026-12-02T18:25:56+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,draftkings,,btts,No,,2.2
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Aston Villa,-1.0,2.7
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Aston Villa,-0.75,2.15
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Aston Villa,-0.5,1.87
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Aston Villa,-0.25,1.62
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Everton,1.0,1.42
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Everton,0.75,1.62
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Everton,0.5,1.83
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_spreads,Everton,0.25,2.15
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,0.5,1.04
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,1.5,1.27
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,2.5,1.83
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,3.5,3.05
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,4.5,5.75
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Over,5.5,11.0
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,0.5,11.0
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,1.5,3.8
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,2.5,2.0
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,3.5,1.38
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,4.5,1.14
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,alternate_totals,Under,5.5,1.04
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,btts,Yes,,1.69
+2026-12-02T18:25:56+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,draftkings,,btts,No,,2.15
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Bournemouth,-0.75,2.4
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Bournemouth,-0.5,2.05
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Bournemouth,-0.25,1.8
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Bournemouth,0.0,1.54
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Brighton and Hove Albion,0.75,1.51
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Brighton and Hove Albion,0.5,1.69
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Brighton and Hove Albion,0.25,1.91
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_spreads,Brighton and Hove Albion,0.0,2.35
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,0.5,1.03
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,1.5,1.25
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,2.5,1.74
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,3.5,2.85
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,4.5,5.25
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,5.5,10.0
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Over,6.5,18.0
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,0.5,12.0
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,1.5,4.0
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,2.5,2.1
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,3.5,1.43
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,4.5,1.17
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,5.5,1.05
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,alternate_totals,Under,6.5,1.0
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,btts,Yes,,1.59
+2026-12-02T18:25:56+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,draftkings,,btts,No,,2.3
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Manchester United,0.5,1.57
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Manchester United,0.25,1.71
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Manchester United,0.0,2.0
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Manchester United,-0.25,2.3
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Newcastle United,-0.5,2.25
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Newcastle United,-0.25,2.0
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Newcastle United,0.0,1.71
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_spreads,Newcastle United,0.25,1.56
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,0.5,1.02
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,1.5,1.17
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,2.5,1.54
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,3.5,2.35
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,4.5,4.1
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,5.5,7.5
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Over,6.5,14.0
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,0.5,15.0
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,1.5,5.0
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,2.5,2.45
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,3.5,1.59
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,4.5,1.24
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,5.5,1.09
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,alternate_totals,Under,6.5,1.02
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,btts,Yes,,1.47
+2026-12-02T18:25:56+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,,btts,No,,2.7
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T18:25:50Z,h2h,Atlético Madrid,,6.0
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T18:25:50Z,h2h,Barcelona,,1.42
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T18:25:50Z,h2h,Draw,,5.5
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Atlético Madrid,1.75,1.62
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Atlético Madrid,1.5,1.8
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Atlético Madrid,1.25,2.0
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Atlético Madrid,1.0,2.3
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Barcelona,-1.75,2.15
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Barcelona,-1.5,1.91
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Barcelona,-1.25,1.74
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_spreads,Barcelona,-1.0,1.56
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,1.5,1.09
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,2.5,1.32
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,3.5,1.8
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,4.5,2.8
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,5.5,4.8
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,6.5,9.0
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Over,7.5,15.0
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,1.5,7.5
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,2.5,3.4
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,3.5,2.0
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,4.5,1.44
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,5.5,1.19
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,6.5,1.07
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,alternate_totals,Under,7.5,1.02
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,btts,Yes,,1.5
+2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,,btts,No,,2.55
