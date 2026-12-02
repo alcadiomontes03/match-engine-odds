@@ -6826,3 +6826,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T19:16:11Z,h2h,Manchester United,,2.85
 2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T19:16:11Z,h2h,Newcastle United,,2.35
 2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,draftkings,2026-12-02T19:16:11Z,h2h,Draw,,3.65
+2026-12-02T19:26:35+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T19:26:20Z,h2h,Atlético Madrid,,6.0
+2026-12-02T19:26:35+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T19:26:20Z,h2h,Barcelona,,1.42
+2026-12-02T19:26:35+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,draftkings,2026-12-02T19:26:20Z,h2h,Draw,,5.5
