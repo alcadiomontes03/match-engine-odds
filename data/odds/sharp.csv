@@ -1202,3 +1202,15 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,pinnacle,2026-12-02T18:25:44Z,h2h,Atlético Madrid,,6.24
 2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,pinnacle,2026-12-02T18:25:44Z,h2h,Barcelona,,1.43
 2026-12-02T18:25:56+00:00,late,LaLiga,b8a455b28ca30fd95640228161c7c5c5,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,pinnacle,2026-12-02T18:25:44Z,h2h,Draw,,5.76
+2026-12-02T19:16:26+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,pinnacle,2026-12-02T19:16:24Z,h2h,Arsenal,,2.1
+2026-12-02T19:16:26+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,pinnacle,2026-12-02T19:16:24Z,h2h,Brentford,,3.6
+2026-12-02T19:16:26+00:00,late,PL,5f5235df01a384e23ff224101ff175e1,2026-12-02T20:15:00Z,Brentford,Arsenal,pinnacle,2026-12-02T19:16:24Z,h2h,Draw,,3.68
+2026-12-02T19:16:26+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,pinnacle,2026-12-02T19:16:24Z,h2h,Aston Villa,,1.96
+2026-12-02T19:16:26+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,pinnacle,2026-12-02T19:16:24Z,h2h,Everton,,4.03
+2026-12-02T19:16:26+00:00,late,PL,2198fb9aab762e9e1c8c6af4113a1d31,2026-12-02T20:15:00Z,Aston Villa,Everton,pinnacle,2026-12-02T19:16:24Z,h2h,Draw,,3.75
+2026-12-02T19:16:26+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,pinnacle,2026-12-02T19:16:24Z,h2h,Bournemouth,,2.34
+2026-12-02T19:16:26+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,pinnacle,2026-12-02T19:16:24Z,h2h,Brighton and Hove Albion,,3.12
+2026-12-02T19:16:26+00:00,late,PL,28546d4aefd5efb320c2d2ceee11b66d,2026-12-02T20:15:00Z,Bournemouth,Brighton and Hove Albion,pinnacle,2026-12-02T19:16:24Z,h2h,Draw,,3.6
+2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,pinnacle,2026-12-02T19:16:24Z,h2h,Manchester United,,2.92
+2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,pinnacle,2026-12-02T19:16:24Z,h2h,Newcastle United,,2.42
+2026-12-02T19:16:26+00:00,late,PL,0c405290d0f977236962e55ba90c2c04,2026-12-02T20:15:00Z,Newcastle United,Manchester United,pinnacle,2026-12-02T19:16:24Z,h2h,Draw,,3.7
