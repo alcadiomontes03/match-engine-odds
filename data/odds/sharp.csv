@@ -1220,3 +1220,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-03T19:50:37+00:00,late,PL,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,pinnacle,2026-12-03T19:50:37Z,h2h,Fulham,,4.26
 2026-12-03T19:50:37+00:00,late,PL,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,pinnacle,2026-12-03T19:50:37Z,h2h,Tottenham Hotspur,,1.95
 2026-12-03T19:50:37+00:00,late,PL,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,pinnacle,2026-12-03T19:50:37Z,h2h,Draw,,3.57
+2026-12-04T19:04:17+00:00,late,LaLiga,ae879dadcd548f1a496b6751b4d85bff,2026-12-04T20:00:00Z,Alavés,Espanyol,pinnacle,2026-12-04T19:03:57Z,h2h,Alavés,,1.91
+2026-12-04T19:04:17+00:00,late,LaLiga,ae879dadcd548f1a496b6751b4d85bff,2026-12-04T20:00:00Z,Alavés,Espanyol,pinnacle,2026-12-04T19:03:57Z,h2h,Espanyol,,4.56
+2026-12-04T19:04:17+00:00,late,LaLiga,ae879dadcd548f1a496b6751b4d85bff,2026-12-04T20:00:00Z,Alavés,Espanyol,pinnacle,2026-12-04T19:03:57Z,h2h,Draw,,3.52
+2026-12-04T19:04:17+00:00,late,Bundesliga,4535d59d6670cc8342d5e6b40ce76fb4,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn,pinnacle,2026-12-04T19:04:07Z,h2h,Bayern Munich,,1.19
+2026-12-04T19:04:17+00:00,late,Bundesliga,4535d59d6670cc8342d5e6b40ce76fb4,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn,pinnacle,2026-12-04T19:04:07Z,h2h,SC Paderborn,,14.5
+2026-12-04T19:04:17+00:00,late,Bundesliga,4535d59d6670cc8342d5e6b40ce76fb4,2026-12-04T19:30:00Z,Bayern Munich,SC Paderborn,pinnacle,2026-12-04T19:04:07Z,h2h,Draw,,8.25
+2026-12-04T19:04:17+00:00,late,Ligue1,2d7a5b011f0c4376e6b5ecf66eb23c38,2026-12-04T19:45:00Z,Toulouse,Paris Saint Germain,pinnacle,2026-12-04T19:04:03Z,h2h,Paris Saint Germain,,1.43
+2026-12-04T19:04:17+00:00,late,Ligue1,2d7a5b011f0c4376e6b5ecf66eb23c38,2026-12-04T19:45:00Z,Toulouse,Paris Saint Germain,pinnacle,2026-12-04T19:04:03Z,h2h,Toulouse,,7.0
+2026-12-04T19:04:17+00:00,late,Ligue1,2d7a5b011f0c4376e6b5ecf66eb23c38,2026-12-04T19:45:00Z,Toulouse,Paris Saint Germain,pinnacle,2026-12-04T19:04:03Z,h2h,Draw,,5.35
