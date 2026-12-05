@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-04T19:04:35+00:00",
+  "generated": "2026-12-05T09:51:13+00:00",
   "mode": "paper (DraftKings only)",
   "edge_threshold": 0.02,
-  "picks": 6,
+  "picks": 14,
   "picks_with_close": 0,
   "mean_clv": null,
   "clv_t": null,
   "by_market": {
-    "totals": 3,
-    "btts": 3
+    "totals": 9,
+    "btts": 5
   },
   "clv_basis": {},
   "gate": "open only with >= 300 picks with a closing price, mean CLV > 0 and CLV t >= 2"
