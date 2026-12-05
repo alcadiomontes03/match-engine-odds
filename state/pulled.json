@@ -308,10 +308,12 @@
  },
  "378d4432ce400c83859123281c1189de": {
   "away": "Real Sociedad",
+  "clv": "2026-12-05T16:32:42+00:00",
   "commence": "2026-12-05T17:30:00Z",
   "comp": "LaLiga",
   "home": "Villarreal",
-  "late": "2026-12-05T09:51:01+00:00",
+  "late": "2026-12-05T16:32:42+00:00",
+  "late_final": true,
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
@@ -415,10 +417,12 @@
  },
  "550c0c298df8a95f8c64eba817ec8f55": {
   "away": "Werder Bremen",
+  "clv": "2026-12-05T16:32:42+00:00",
   "commence": "2026-12-05T17:30:00Z",
   "comp": "Bundesliga",
   "home": "Eintracht Frankfurt",
-  "late": "2026-12-05T09:51:01+00:00",
+  "late": "2026-12-05T16:32:42+00:00",
+  "late_final": true,
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
@@ -675,6 +679,7 @@
   "btts_empty:Ligue1": 0,
   "btts_empty:PL": 0,
   "clv:2026-W47": 2,
+  "clv:2026-W49": 2,
   "empty:alternate_spreads:Bundesliga": 0,
   "empty:alternate_spreads:LaLiga": 0,
   "empty:alternate_spreads:Ligue1": 0,
@@ -932,7 +937,8 @@
   "commence": "2026-12-05T17:30:00Z",
   "comp": "PL",
   "home": "Nottingham Forest",
-  "late": "2026-12-05T09:51:01+00:00",
+  "late": "2026-12-05T16:32:42+00:00",
+  "late_final": true,
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },

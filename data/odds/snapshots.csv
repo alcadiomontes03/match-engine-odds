@@ -7558,3 +7558,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,draftkings,2026-12-05T15:12:12Z,h2h,Auxerre,,8.0
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,draftkings,2026-12-05T15:12:12Z,h2h,Lille,,1.39
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,draftkings,2026-12-05T15:12:12Z,h2h,Draw,,4.8
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,draftkings,2026-12-05T16:32:42Z,h2h,Brighton and Hove Albion,,2.3
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,draftkings,2026-12-05T16:32:42Z,h2h,Nottingham Forest,,3.25
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,draftkings,2026-12-05T16:32:42Z,h2h,Draw,,3.3
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,draftkings,2026-12-05T16:32:26Z,h2h,Real Sociedad,,3.5
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,draftkings,2026-12-05T16:32:26Z,h2h,Villarreal,,1.95
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,draftkings,2026-12-05T16:32:26Z,h2h,Draw,,4.1
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,draftkings,2026-12-05T16:32:15Z,h2h,Eintracht Frankfurt,,2.05
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,draftkings,2026-12-05T16:32:15Z,h2h,Werder Bremen,,3.05
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,draftkings,2026-12-05T16:32:15Z,h2h,Draw,,3.8

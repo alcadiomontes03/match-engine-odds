@@ -1334,3 +1334,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Auxerre,,8.35
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Lille,,1.42
 2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Draw,,4.87
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,pinnacle,2026-12-05T16:32:32Z,h2h,Brighton and Hove Albion,,2.32
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,pinnacle,2026-12-05T16:32:32Z,h2h,Nottingham Forest,,3.38
+2026-12-05T16:32:42+00:00,late,PL,dfaf905afe62b3d0dbfe1757da362f21,2026-12-05T17:30:00Z,Nottingham Forest,Brighton and Hove Albion,pinnacle,2026-12-05T16:32:32Z,h2h,Draw,,3.35
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,pinnacle,2026-12-05T16:32:33Z,h2h,Real Sociedad,,3.45
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,pinnacle,2026-12-05T16:32:33Z,h2h,Villarreal,,2.02
+2026-12-05T16:32:42+00:00,late,LaLiga,378d4432ce400c83859123281c1189de,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,pinnacle,2026-12-05T16:32:33Z,h2h,Draw,,4.16
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,pinnacle,2026-12-05T16:32:32Z,h2h,Eintracht Frankfurt,,2.12
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,pinnacle,2026-12-05T16:32:32Z,h2h,Werder Bremen,,3.3
+2026-12-05T16:32:42+00:00,late,Bundesliga,550c0c298df8a95f8c64eba817ec8f55,2026-12-05T17:30:00Z,Eintracht Frankfurt,Werder Bremen,pinnacle,2026-12-05T16:32:32Z,h2h,Draw,,4.0
