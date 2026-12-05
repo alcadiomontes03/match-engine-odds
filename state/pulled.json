@@ -430,16 +430,6 @@
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
  },
- "577976c4b042018534e14db9ce579cf6": {
-  "away": "Borussia Dortmund",
-  "commence": "2026-11-21T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Borussia Monchengladbach",
-  "late": "2026-11-21T13:25:14+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "59e9722830fbf906910c1526eddf110c": {
   "away": "Real Madrid",
   "commence": "2026-12-06T15:15:00Z",
@@ -882,16 +872,6 @@
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
- "c24cf629b4eaf0ebc4ca2c5beb73747c": {
-  "away": "SC Paderborn",
-  "commence": "2026-11-21T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Bayer Leverkusen",
-  "late": "2026-11-21T13:25:14+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "c7aff6bfea3ca1c4b177694977831b85": {
   "away": "Ipswich Town",
   "commence": "2026-12-01T20:00:00Z",
@@ -907,16 +887,6 @@
   "late": "2026-11-28T11:55:10+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "c8bcd407a7b987234c72c62ec37246ef": {
-  "away": "SC Freiburg",
-  "commence": "2026-11-21T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Elversberg",
-  "late": "2026-11-21T13:25:14+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "c99772cba1418e72f2eded26e4afeb59": {
   "away": "Alav\u00e9s",
@@ -935,16 +905,6 @@
   "late": "2026-11-29T18:49:46+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "ca93df81e976fbe345a6175bb24e3f19": {
-  "away": "RB Leipzig",
-  "commence": "2026-11-21T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Union Berlin",
-  "late": "2026-11-21T13:25:14+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
   "away": "Borussia Dortmund",
@@ -976,16 +936,6 @@
   "comp": "PL",
   "home": "Bournemouth",
   "late": "2026-11-21T13:55:23+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
- "d0128b7d64e40ca3f1ae1b288b47117a": {
-  "away": "TSG Hoffenheim",
-  "commence": "2026-11-21T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Eintracht Frankfurt",
-  "late": "2026-11-21T13:25:14+00:00",
   "late_final": true,
   "side": "2026-11-21T12:14:37+00:00",
   "weekly": "2026-11-16T23:14:42+00:00"
