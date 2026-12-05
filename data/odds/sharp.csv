@@ -1355,3 +1355,9 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-05T18:43:14+00:00,late,Ligue1,219b1f7a6a968c14cb9777d7b994cdb9,2026-12-05T19:45:00Z,Strasbourg,Lorient,pinnacle,2026-12-05T18:43:07Z,h2h,Lorient,,3.2
 2026-12-05T18:43:14+00:00,late,Ligue1,219b1f7a6a968c14cb9777d7b994cdb9,2026-12-05T19:45:00Z,Strasbourg,Lorient,pinnacle,2026-12-05T18:43:07Z,h2h,Strasbourg,,2.38
 2026-12-05T18:43:14+00:00,late,Ligue1,219b1f7a6a968c14cb9777d7b994cdb9,2026-12-05T19:45:00Z,Strasbourg,Lorient,pinnacle,2026-12-05T18:43:07Z,h2h,Draw,,3.42
+2026-12-05T19:03:22+00:00,late,PL,0914c4bf6d6a0d17ddd946b34b4e8912,2026-12-05T20:00:00Z,Brentford,Manchester City,pinnacle,2026-12-05T19:03:11Z,h2h,Brentford,,3.32
+2026-12-05T19:03:22+00:00,late,PL,0914c4bf6d6a0d17ddd946b34b4e8912,2026-12-05T20:00:00Z,Brentford,Manchester City,pinnacle,2026-12-05T19:03:11Z,h2h,Manchester City,,2.12
+2026-12-05T19:03:22+00:00,late,PL,0914c4bf6d6a0d17ddd946b34b4e8912,2026-12-05T20:00:00Z,Brentford,Manchester City,pinnacle,2026-12-05T19:03:11Z,h2h,Draw,,3.94
+2026-12-05T19:03:22+00:00,late,LaLiga,a6378d2226c38068085412dcfe6ed2c9,2026-12-05T20:00:00Z,Barcelona,Celta Vigo,pinnacle,2026-12-05T19:03:14Z,h2h,Barcelona,,1.17
+2026-12-05T19:03:22+00:00,late,LaLiga,a6378d2226c38068085412dcfe6ed2c9,2026-12-05T20:00:00Z,Barcelona,Celta Vigo,pinnacle,2026-12-05T19:03:14Z,h2h,Celta Vigo,,15.33
+2026-12-05T19:03:22+00:00,late,LaLiga,a6378d2226c38068085412dcfe6ed2c9,2026-12-05T20:00:00Z,Barcelona,Celta Vigo,pinnacle,2026-12-05T19:03:14Z,h2h,Draw,,8.7
