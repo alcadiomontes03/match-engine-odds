@@ -1331,3 +1331,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-05T14:12:03+00:00,late,LaLiga,188e30796d25595e117480df1cfb19b8,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,pinnacle,2026-12-05T14:11:58Z,h2h,Levante,,4.54
 2026-12-05T14:12:03+00:00,late,LaLiga,188e30796d25595e117480df1cfb19b8,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,pinnacle,2026-12-05T14:11:58Z,h2h,Rayo Vallecano,,1.81
 2026-12-05T14:12:03+00:00,late,LaLiga,188e30796d25595e117480df1cfb19b8,2026-12-05T15:15:00Z,Rayo Vallecano,Levante,pinnacle,2026-12-05T14:11:58Z,h2h,Draw,,3.87
+2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Auxerre,,8.35
+2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Lille,,1.42
+2026-12-05T15:12:17+00:00,late,Ligue1,0664eb46841c1e73a465bfca504b9b54,2026-12-05T16:15:00Z,Lille,Auxerre,pinnacle,2026-12-05T15:12:11Z,h2h,Draw,,4.87
