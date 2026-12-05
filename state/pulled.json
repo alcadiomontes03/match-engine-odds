@@ -143,16 +143,6 @@
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
  },
- "1bb4951d418dcb641c608e085b87a1c3": {
-  "away": "Real Betis",
-  "commence": "2026-11-21T17:30:00Z",
-  "comp": "LaLiga",
-  "home": "Sevilla",
-  "late": "2026-11-21T16:26:02+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "20c78c2ef75c4a6d7f4af81dd32e97cd": {
   "away": "Villarreal",
   "commence": "2026-11-29T17:30:00Z",
@@ -461,16 +451,6 @@
   "side": "2026-12-02T18:25:56+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
- "67846fc0359aeff2d0b6f3f8a2a674f4": {
-  "away": "VfB Stuttgart",
-  "commence": "2026-11-21T17:30:00Z",
-  "comp": "Bundesliga",
-  "home": "FC Schalke 04",
-  "late": "2026-11-21T16:26:02+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "698f4a7967ead89e10205a68ceb4bda4": {
   "away": "Borussia Monchengladbach",
   "commence": "2026-11-27T19:30:00Z",
@@ -489,16 +469,6 @@
   "late": "2026-11-29T14:18:42+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "71bf9fe98c3e3be39cd1d059f8d71ae8": {
-  "away": "Arsenal",
-  "commence": "2026-11-21T17:30:00Z",
-  "comp": "PL",
-  "home": "Newcastle United",
-  "late": "2026-11-21T16:26:02+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "71c08940a73e9f42d503449f052a1bdf": {
   "away": "Rennes",
