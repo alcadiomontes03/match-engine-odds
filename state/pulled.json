@@ -435,16 +435,6 @@
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
  },
- "7a62fe738bd20cfff6027c52fec05d51": {
-  "away": "Atl\u00e9tico Madrid",
-  "commence": "2026-11-22T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Getafe",
-  "late": "2026-11-22T19:02:47+00:00",
-  "late_final": true,
-  "side": "2026-11-22T12:00:42+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "80c92a163a81b69fef76530221e2edd0": {
   "away": "Real Racing Club de Santander",
   "commence": "2026-11-27T20:00:00Z",
@@ -512,16 +502,6 @@
   "late": "2026-11-29T15:28:58+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "98fae24771271c96d5dd364e535405d2": {
-  "away": "Le Mans FC",
-  "commence": "2026-11-22T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Marseille",
-  "late": "2026-11-22T18:42:23+00:00",
-  "late_final": true,
-  "side": "2026-11-22T11:50:24+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "9d23f6ad21946dd258869ebc22236cf0": {
   "away": "Aston Villa",
