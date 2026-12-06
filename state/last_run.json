@@ -1,11 +1,11 @@
 {
- "utc": "2026-12-06T15:36:18+00:00",
+ "utc": "2026-12-06T16:16:23+00:00",
  "markets": "h2h",
  "bookmakers": "draftkings",
  "leagues": {
   "PL": {
-   "events_from_api": 17,
-   "after_team_filter": 17,
+   "events_from_api": 15,
+   "after_team_filter": 15,
    "team_filter": [],
    "due_weekly": 8,
    "weekly_done": true,
@@ -28,8 +28,8 @@
    "due_late": 0
   },
   "Ligue1": {
-   "events_from_api": 12,
-   "after_team_filter": 12,
+   "events_from_api": 11,
+   "after_team_filter": 11,
    "team_filter": [],
    "due_weekly": 9,
    "weekly_done": true,
