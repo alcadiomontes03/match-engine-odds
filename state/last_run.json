@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-06T16:36:32+00:00",
+ "utc": "2026-12-06T17:26:37+00:00",
  "markets": "h2h",
  "bookmakers": "draftkings",
  "leagues": {
@@ -12,10 +12,10 @@
    "due_late": 0
   },
   "LaLiga": {
-   "events_from_api": 14,
-   "after_team_filter": 14,
+   "events_from_api": 13,
+   "after_team_filter": 13,
    "team_filter": [],
-   "due_weekly": 10,
+   "due_weekly": 9,
    "weekly_done": true,
    "due_late": 0
   },
