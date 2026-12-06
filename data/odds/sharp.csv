@@ -1394,3 +1394,9 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-06T11:54:43+00:00,late,Ligue1,2c07c0c3ca22cd045e140f4054b91323,2026-12-06T19:45:00Z,Marseille,Nice,pinnacle,2026-12-06T11:54:42Z,h2h,Marseille,,2.12
 2026-12-06T11:54:43+00:00,late,Ligue1,2c07c0c3ca22cd045e140f4054b91323,2026-12-06T19:45:00Z,Marseille,Nice,pinnacle,2026-12-06T11:54:42Z,h2h,Nice,,3.54
 2026-12-06T11:54:43+00:00,late,Ligue1,2c07c0c3ca22cd045e140f4054b91323,2026-12-06T19:45:00Z,Marseille,Nice,pinnacle,2026-12-06T11:54:42Z,h2h,Draw,,3.7
+2026-12-06T12:04:50+00:00,late,LaLiga,b3ecf4f05571a5c613459857c9b3f7b0,2026-12-06T13:00:00Z,CA Osasuna,Elche CF,pinnacle,2026-12-06T12:04:35Z,h2h,CA Osasuna,,1.88
+2026-12-06T12:04:50+00:00,late,LaLiga,b3ecf4f05571a5c613459857c9b3f7b0,2026-12-06T13:00:00Z,CA Osasuna,Elche CF,pinnacle,2026-12-06T12:04:35Z,h2h,Elche CF,,4.59
+2026-12-06T12:04:50+00:00,late,LaLiga,b3ecf4f05571a5c613459857c9b3f7b0,2026-12-06T13:00:00Z,CA Osasuna,Elche CF,pinnacle,2026-12-06T12:04:35Z,h2h,Draw,,3.63
+2026-12-06T12:04:50+00:00,late,LaLiga,24d5861f7f820bd4e070deaaa063fac9,2026-12-06T20:00:00Z,Atlético Madrid,Real Betis,pinnacle,2026-12-06T12:04:35Z,h2h,Atlético Madrid,,1.51
+2026-12-06T12:04:50+00:00,late,LaLiga,24d5861f7f820bd4e070deaaa063fac9,2026-12-06T20:00:00Z,Atlético Madrid,Real Betis,pinnacle,2026-12-06T12:04:35Z,h2h,Real Betis,,6.67
+2026-12-06T12:04:50+00:00,late,LaLiga,24d5861f7f820bd4e070deaaa063fac9,2026-12-06T20:00:00Z,Atlético Madrid,Real Betis,pinnacle,2026-12-06T12:04:35Z,h2h,Draw,,4.57
