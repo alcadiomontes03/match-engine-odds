@@ -106,16 +106,6 @@
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
  },
- "13ac2151b9f6893cedb7f509e64eb070": {
-  "away": "Toulouse",
-  "commence": "2026-11-21T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "RC Lens",
-  "late": "2026-11-21T18:46:45+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "162927041eba2297840966c6f7955053": {
   "away": "Le Havre",
   "commence": "2026-12-05T19:45:00Z",
@@ -389,16 +379,6 @@
   "side": "2026-11-22T06:39:14+00:00",
   "weekly": "2026-11-16T23:14:42+00:00"
  },
- "4d6dd3defbbe20fa24b719f9fcdbf280": {
-  "away": "Brest",
-  "commence": "2026-11-21T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Strasbourg",
-  "late": "2026-11-21T18:46:45+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "5089643216359c9456d425930e6c57d9": {
   "away": "1. FC K\u00f6ln",
   "commence": "2026-12-05T14:30:00Z",
@@ -540,26 +520,6 @@
   "late": "2026-11-22T15:11:30+00:00",
   "late_final": true,
   "side": "2026-11-22T08:19:35+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
- "90af957b2f622a5cf805e60b151c54b9": {
-  "away": "Celta Vigo",
-  "commence": "2026-11-21T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Real Madrid",
-  "late": "2026-11-21T18:57:00+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
- "9130b46991ab991f808daf307f004469": {
-  "away": "Auxerre",
-  "commence": "2026-11-21T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "AS Monaco",
-  "late": "2026-11-21T18:46:45+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
   "weekly": "2026-11-16T23:14:42+00:00"
  },
  "93deed2cc6f80d75270abbb13437c51c": {
@@ -879,16 +839,6 @@
   "late": "2026-11-29T15:28:58+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "d2113ca19873218496f8b2fe6c7e7c41": {
-  "away": "Lyon",
-  "commence": "2026-11-21T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Lille",
-  "late": "2026-11-21T18:46:45+00:00",
-  "late_final": true,
-  "side": "2026-11-21T12:14:37+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "d9b748c2294aa4a1c25edef3545c3dc1": {
   "away": "Ipswich Town",
