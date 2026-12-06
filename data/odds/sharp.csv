@@ -1415,3 +1415,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-06T14:15:37+00:00,late,LaLiga,59e9722830fbf906910c1526eddf110c,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,pinnacle,2026-12-06T14:15:27Z,h2h,Athletic Bilbao,,5.86
 2026-12-06T14:15:37+00:00,late,LaLiga,59e9722830fbf906910c1526eddf110c,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,pinnacle,2026-12-06T14:15:27Z,h2h,Real Madrid,,1.54
 2026-12-06T14:15:37+00:00,late,LaLiga,59e9722830fbf906910c1526eddf110c,2026-12-06T15:15:00Z,Athletic Bilbao,Real Madrid,pinnacle,2026-12-06T14:15:27Z,h2h,Draw,,4.68
+2026-12-06T15:16:05+00:00,late,Ligue1,3160c4ebce077755037d4ff63025fca5,2026-12-06T16:15:00Z,Rennes,Brest,pinnacle,2026-12-06T15:15:58Z,h2h,Brest,,3.57
+2026-12-06T15:16:05+00:00,late,Ligue1,3160c4ebce077755037d4ff63025fca5,2026-12-06T16:15:00Z,Rennes,Brest,pinnacle,2026-12-06T15:15:58Z,h2h,Rennes,,2.06
+2026-12-06T15:16:05+00:00,late,Ligue1,3160c4ebce077755037d4ff63025fca5,2026-12-06T16:15:00Z,Rennes,Brest,pinnacle,2026-12-06T15:15:58Z,h2h,Draw,,3.86
