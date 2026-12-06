@@ -164,16 +164,6 @@
   "side": "2026-12-05T11:51:31+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
- "230a356290e1a358e9dd2f7fa23de3b9": {
-  "away": "Brighton and Hove Albion",
-  "commence": "2026-11-22T14:00:00Z",
-  "comp": "PL",
-  "home": "Hull City",
-  "late": "2026-11-22T13:00:54+00:00",
-  "late_final": true,
-  "side": "2026-11-22T06:09:05+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "24b99950496c624f7124922fc1bda8bd": {
   "away": "RC Lens",
   "commence": "2026-11-28T16:15:00Z",
@@ -596,16 +586,6 @@
   "late": "2026-11-28T16:26:20+00:00",
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
- },
- "9e5d4a91e379ddffa179b02bf9e09530": {
-  "away": "Angers",
-  "commence": "2026-11-22T14:00:00Z",
-  "comp": "Ligue1",
-  "home": "Paris FC",
-  "late": "2026-11-22T13:00:54+00:00",
-  "late_final": true,
-  "side": "2026-11-22T06:09:05+00:00",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "_meta": {
   "btts_empty:Bundesliga": 0,
