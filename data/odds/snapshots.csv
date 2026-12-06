@@ -7818,3 +7818,26 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-06T08:34:12+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,draftkings,,alternate_totals,Under,7.5,1.0
 2026-12-06T08:34:12+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,draftkings,,btts,Yes,,1.36
 2026-12-06T08:34:12+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,draftkings,,btts,No,,3.1
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,2026-12-06T09:34:14Z,h2h,Getafe,,2.75
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,2026-12-06T09:34:14Z,h2h,Valencia,,3.0
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,2026-12-06T09:34:14Z,h2h,Draw,,2.9
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Getafe,-0.5,2.55
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Getafe,-0.25,2.2
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Getafe,0.0,1.77
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Getafe,0.25,1.53
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Valencia,0.5,1.45
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Valencia,0.25,1.61
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Valencia,0.0,1.91
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_spreads,Valencia,-0.25,2.35
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Over,0.5,1.12
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Over,1.5,1.59
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Over,2.5,2.8
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Over,3.5,5.5
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Over,4.5,12.0
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Under,0.5,6.0
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Under,1.5,2.35
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Under,2.5,1.44
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Under,3.5,1.14
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,alternate_totals,Under,4.5,1.03
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,btts,Yes,,2.15
+2026-12-06T09:34:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,draftkings,,btts,No,,1.67
