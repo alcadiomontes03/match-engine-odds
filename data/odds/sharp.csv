@@ -1424,3 +1424,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-06T15:26:11+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,pinnacle,2026-12-06T15:26:06Z,h2h,Elversberg,,3.34
 2026-12-06T15:26:11+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,pinnacle,2026-12-06T15:26:06Z,h2h,VfB Stuttgart,,2.07
 2026-12-06T15:26:11+00:00,late,Bundesliga,a1b1684ab8d51cc6692d6337106459ce,2026-12-06T16:30:00Z,Elversberg,VfB Stuttgart,pinnacle,2026-12-06T15:26:06Z,h2h,Draw,,4.13
+2026-12-06T16:26:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,pinnacle,2026-12-06T16:26:21Z,h2h,Getafe,,2.78
+2026-12-06T16:26:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,pinnacle,2026-12-06T16:26:21Z,h2h,Valencia,,3.11
+2026-12-06T16:26:25+00:00,late,LaLiga,93deed2cc6f80d75270abbb13437c51c,2026-12-06T17:30:00Z,Getafe,Valencia,pinnacle,2026-12-06T16:26:21Z,h2h,Draw,,2.92
