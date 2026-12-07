@@ -1547,3 +1547,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-07T15:59:40+00:00,weekly,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-07T15:59:17Z,h2h,Lyon,,2.13
 2026-12-07T15:59:40+00:00,weekly,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-07T15:59:17Z,h2h,Marseille,,3.39
 2026-12-07T15:59:40+00:00,weekly,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-07T15:59:17Z,h2h,Draw,,3.67
+2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Málaga,,7.61
+2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Sevilla,,1.47
+2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Draw,,4.59
