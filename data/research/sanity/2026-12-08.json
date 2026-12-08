@@ -1,0 +1,141 @@
+{
+ "run_at": "2026-12-08T12:49:08+00:00",
+ "code_version": "research-5 (2026-11-09)",
+ "status": "fail",
+ "checks": [
+  {
+   "check": "goal level D1 (ratings)",
+   "level": "ok",
+   "detail": "71 matches: predicted 3.33, actual 3.25 goals/game (diff -0.08, z -0.3)",
+   "items": []
+  },
+  {
+   "check": "goal level D1 (market grid)",
+   "level": "ok",
+   "detail": "68 matches: predicted 3.51, actual 3.21 goals/game (diff -0.30, z -1.2)",
+   "items": []
+  },
+  {
+   "check": "goal level E0 (ratings)",
+   "level": "ok",
+   "detail": "99 matches: predicted 2.74, actual 2.73 goals/game (diff -0.01, z -0.1)",
+   "items": []
+  },
+  {
+   "check": "goal level E0 (market grid)",
+   "level": "ok",
+   "detail": "99 matches: predicted 2.95, actual 2.73 goals/game (diff -0.22, z -1.4)",
+   "items": []
+  },
+  {
+   "check": "goal level F1 (ratings)",
+   "level": "ok",
+   "detail": "72 matches: predicted 2.96, actual 3.03 goals/game (diff +0.07, z +0.3)",
+   "items": []
+  },
+  {
+   "check": "goal level F1 (market grid)",
+   "level": "ok",
+   "detail": "71 matches: predicted 3.02, actual 3.00 goals/game (diff -0.02, z -0.1)",
+   "items": []
+  },
+  {
+   "check": "goal level SP1 (ratings)",
+   "level": "ok",
+   "detail": "92 matches: predicted 2.87, actual 3.03 goals/game (diff +0.16, z +0.8)",
+   "items": []
+  },
+  {
+   "check": "goal level SP1 (market grid)",
+   "level": "ok",
+   "detail": "91 matches: predicted 2.98, actual 2.99 goals/game (diff +0.01, z +0.0)",
+   "items": []
+  },
+  {
+   "check": "missing results (kicked off 6h+ ago)",
+   "level": "ok",
+   "detail": "0 fixtures",
+   "items": []
+  },
+  {
+   "check": "results without match stats (last 10 days)",
+   "level": "ok",
+   "detail": "0 results",
+   "items": []
+  },
+  {
+   "check": "duplicate fixtures",
+   "level": "fail",
+   "detail": "1 pairs",
+   "items": [
+    "('F1', 'Lorient', 'Brest') c1a1e850def721bbfc43ff80c133a5e6 / 5118966f484adf525196d196a61bc5d6"
+   ]
+  },
+  {
+   "check": "result letter matches the score",
+   "level": "ok",
+   "detail": "0 mismatches",
+   "items": []
+  },
+  {
+   "check": "prediction probabilities",
+   "level": "ok",
+   "detail": "0 problems",
+   "items": []
+  },
+  {
+   "check": "predictions carrying gate_open: true",
+   "level": "ok",
+   "detail": "0 predictions copy the league's old blend-validation flag from state/summary; blend weight is 0, so no price is affected, but the flag reads as if the CLV gate were open",
+   "items": []
+  },
+  {
+   "check": "odds overrounds in a sane range",
+   "level": "ok",
+   "detail": "0 prices",
+   "items": []
+  },
+  {
+   "check": "odds-feed names close to fixture names",
+   "level": "ok",
+   "detail": "0 weak matches (check by eye; abbreviations can be fine)",
+   "items": []
+  },
+  {
+   "check": "auto-picks with no fixture",
+   "level": "ok",
+   "detail": "0",
+   "items": []
+  },
+  {
+   "check": "close price timing",
+   "level": "ok",
+   "detail": "281 matches, median 64 min before kickoff, 176 within 65 min, max 1440",
+   "items": []
+  },
+  {
+   "check": "side price timing",
+   "level": "warn",
+   "detail": "245 matches, median 315 min before kickoff, 11 within 65 min, max 1440",
+   "items": []
+  },
+  {
+   "check": "football-data results with no dashboard fixture",
+   "level": "ok",
+   "detail": "0 matches since 2026-10-09; football-data runs about a week behind, so this covers results up to 2026-12-06",
+   "items": []
+  },
+  {
+   "check": "DraftKings events with no dashboard fixture",
+   "level": "ok",
+   "detail": "0 kicked-off events since 2026-10-09 (no fixture with this event id, nor one within 2 days with similar team names)",
+   "items": []
+  },
+  {
+   "check": "odds API credits",
+   "level": "ok",
+   "detail": "297 left (side markets drop to BTTS only below 130)",
+   "items": []
+  }
+ ]
+}
