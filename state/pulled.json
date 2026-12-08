@@ -771,13 +771,6 @@
   "home": "Brest",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
- "aa77e2a08a1a003b0bbb62a5f8e8ae42": {
-  "away": "Everton",
-  "commence": "2026-11-23T20:00:00Z",
-  "comp": "PL",
-  "home": "Brentford",
-  "weekly": "2026-11-16T23:14:42+00:00"
- },
  "aaa86a483888836242da663a46957894": {
   "away": "Lille",
   "commence": "2026-11-28T19:45:00Z",
@@ -805,13 +798,6 @@
   "late_final": true,
   "side": "2026-12-04T19:04:17+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
- },
- "afae1c9d986e4ab2200dc9bd44b6b6c4": {
-  "away": "Elche CF",
-  "commence": "2026-11-23T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Levante",
-  "weekly": "2026-11-16T23:14:42+00:00"
  },
  "b0e098cb07f4916a905fbc0863b15492": {
   "away": "CA Osasuna",
