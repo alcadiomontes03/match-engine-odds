@@ -1550,3 +1550,18 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Málaga,,7.61
 2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Sevilla,,1.47
 2026-12-07T19:00:29+00:00,late,LaLiga,dce7c3c907eb304c1884dc9f87ecda2f,2026-12-07T20:00:00Z,Sevilla,Málaga,pinnacle,2026-12-07T19:00:26Z,h2h,Draw,,4.59
+2026-12-12T18:58:27+00:00,late,LaLiga,52a005e23716872fc40b6471bdfcc80f,2026-12-12T20:00:00Z,Real Betis,Real Racing Club de Santander,pinnacle,2026-12-12T18:58:26Z,h2h,Real Betis,,1.47
+2026-12-12T18:58:27+00:00,late,LaLiga,52a005e23716872fc40b6471bdfcc80f,2026-12-12T20:00:00Z,Real Betis,Real Racing Club de Santander,pinnacle,2026-12-12T18:58:26Z,h2h,Real Racing Club de Santander,,6.14
+2026-12-12T18:58:27+00:00,late,LaLiga,52a005e23716872fc40b6471bdfcc80f,2026-12-12T20:00:00Z,Real Betis,Real Racing Club de Santander,pinnacle,2026-12-12T18:58:26Z,h2h,Draw,,5.29
+2026-12-12T18:58:27+00:00,late,Ligue1,937d5d2a271843f9e36240ad5adde19d,2026-12-12T19:45:00Z,Angers,Strasbourg,pinnacle,2026-12-12T18:58:25Z,h2h,Angers,,4.05
+2026-12-12T18:58:27+00:00,late,Ligue1,937d5d2a271843f9e36240ad5adde19d,2026-12-12T19:45:00Z,Angers,Strasbourg,pinnacle,2026-12-12T18:58:25Z,h2h,Strasbourg,,2.0
+2026-12-12T18:58:27+00:00,late,Ligue1,937d5d2a271843f9e36240ad5adde19d,2026-12-12T19:45:00Z,Angers,Strasbourg,pinnacle,2026-12-12T18:58:25Z,h2h,Draw,,3.59
+2026-12-12T18:58:27+00:00,late,Ligue1,a8e014bd2e0d084e5f8aacd32f7e046f,2026-12-12T19:45:00Z,Brest,Troyes,pinnacle,2026-12-12T18:58:25Z,h2h,Brest,,1.85
+2026-12-12T18:58:27+00:00,late,Ligue1,a8e014bd2e0d084e5f8aacd32f7e046f,2026-12-12T19:45:00Z,Brest,Troyes,pinnacle,2026-12-12T18:58:25Z,h2h,Troyes,,4.37
+2026-12-12T18:58:27+00:00,late,Ligue1,a8e014bd2e0d084e5f8aacd32f7e046f,2026-12-12T19:45:00Z,Brest,Troyes,pinnacle,2026-12-12T18:58:25Z,h2h,Draw,,3.91
+2026-12-12T18:58:27+00:00,late,Ligue1,3a0779ac46ba3e73bb7dda80861e555d,2026-12-12T19:45:00Z,Le Havre,Le Mans FC,pinnacle,2026-12-12T18:58:25Z,h2h,Le Havre,,2.85
+2026-12-12T18:58:27+00:00,late,Ligue1,3a0779ac46ba3e73bb7dda80861e555d,2026-12-12T19:45:00Z,Le Havre,Le Mans FC,pinnacle,2026-12-12T18:58:25Z,h2h,Le Mans FC,,2.69
+2026-12-12T18:58:27+00:00,late,Ligue1,3a0779ac46ba3e73bb7dda80861e555d,2026-12-12T19:45:00Z,Le Havre,Le Mans FC,pinnacle,2026-12-12T18:58:25Z,h2h,Draw,,3.31
+2026-12-12T18:58:27+00:00,late,Ligue1,bec1ad503aced23244a12656112a1292,2026-12-12T19:45:00Z,Nice,RC Lens,pinnacle,2026-12-12T18:58:25Z,h2h,Nice,,2.37
+2026-12-12T18:58:27+00:00,late,Ligue1,bec1ad503aced23244a12656112a1292,2026-12-12T19:45:00Z,Nice,RC Lens,pinnacle,2026-12-12T18:58:25Z,h2h,RC Lens,,3.02
+2026-12-12T18:58:27+00:00,late,Ligue1,bec1ad503aced23244a12656112a1292,2026-12-12T19:45:00Z,Nice,RC Lens,pinnacle,2026-12-12T18:58:25Z,h2h,Draw,,3.67
