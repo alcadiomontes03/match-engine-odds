@@ -8534,3 +8534,28 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T11:05:14+00:00,late,PL,547d4be26857a5298eebdcb3e90b2ffa,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,draftkings,,alternate_totals,Under,6.5,1.03
 2026-12-13T11:05:14+00:00,late,PL,547d4be26857a5298eebdcb3e90b2ffa,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,draftkings,,btts,Yes,,1.43
 2026-12-13T11:05:14+00:00,late,PL,547d4be26857a5298eebdcb3e90b2ffa,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,draftkings,,btts,No,,2.8
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,2026-12-13T11:44:59Z,h2h,Lyon,,2.2
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,2026-12-13T11:44:59Z,h2h,Marseille,,3.3
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,2026-12-13T11:44:59Z,h2h,Draw,,3.45
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Lyon,-0.75,2.5
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Lyon,-0.5,2.1
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Lyon,-0.25,1.83
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Lyon,0.0,1.56
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Marseille,0.75,1.48
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Marseille,0.5,1.67
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Marseille,0.25,1.87
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_spreads,Marseille,0.0,2.25
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,0.5,1.04
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,1.5,1.27
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,2.5,1.8
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,3.5,3.0
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,4.5,5.5
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Over,5.5,11.0
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,0.5,10.5
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,1.5,3.75
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,2.5,2.0
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,3.5,1.38
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,4.5,1.14
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,alternate_totals,Under,5.5,1.04
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,btts,Yes,,1.62
+2026-12-13T11:45:25+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,draftkings,,btts,No,,2.25
