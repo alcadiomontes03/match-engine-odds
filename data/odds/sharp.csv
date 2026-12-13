@@ -1652,3 +1652,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T18:47:53+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-13T18:47:37Z,h2h,Lyon,,2.28
 2026-12-13T18:47:53+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-13T18:47:37Z,h2h,Marseille,,3.33
 2026-12-13T18:47:53+00:00,late,Ligue1,db66ca98c55cc867b1bec7b9522dd070,2026-12-13T19:45:00Z,Lyon,Marseille,pinnacle,2026-12-13T18:47:37Z,h2h,Draw,,3.49
+2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,CA Osasuna,,21.14
+2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,Real Madrid,,1.12
+2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,Draw,,10.91
