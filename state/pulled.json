@@ -516,15 +516,6 @@
   "late_final": true,
   "weekly": "2026-11-23T20:56:16+00:00"
  },
- "98dc79e39433bb4c59bf9753e35a5cdf": {
-  "away": "Augsburg",
-  "commence": "2026-11-29T16:30:00Z",
-  "comp": "Bundesliga",
-  "home": "TSG Hoffenheim",
-  "late": "2026-11-29T15:28:58+00:00",
-  "late_final": true,
-  "weekly": "2026-11-23T20:56:16+00:00"
- },
  "_meta": {
   "btts_empty:Bundesliga": 0,
   "btts_empty:LaLiga": 0,
@@ -757,15 +748,6 @@
   "late_final": true,
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
- },
- "d20ede55e54ed7b55fdc36ca373727c0": {
-  "away": "Manchester City",
-  "commence": "2026-11-29T16:30:00Z",
-  "comp": "PL",
-  "home": "Arsenal",
-  "late": "2026-11-29T15:28:58+00:00",
-  "late_final": true,
-  "weekly": "2026-11-23T20:56:16+00:00"
  },
  "d8cb57580af2597eaa8fff65dce6c22f": {
   "away": "Augsburg",
