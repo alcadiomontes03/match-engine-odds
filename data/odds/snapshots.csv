@@ -8374,3 +8374,30 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T07:54:01+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,draftkings,,alternate_totals,Under,4.5,1.06
 2026-12-13T07:54:01+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,draftkings,,btts,Yes,,1.95
 2026-12-13T07:54:01+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,draftkings,,btts,No,,1.83
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,2026-12-13T08:22:52Z,h2h,AS Monaco,,2.95
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,2026-12-13T08:22:52Z,h2h,Rennes,,2.3
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,2026-12-13T08:22:52Z,h2h,Draw,,3.7
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,AS Monaco,0.5,1.62
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,AS Monaco,0.25,1.8
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,AS Monaco,0.0,2.1
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,AS Monaco,-0.25,2.45
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,Rennes,-0.5,2.15
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,Rennes,-0.25,1.91
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,Rennes,0.0,1.65
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_spreads,Rennes,0.25,1.5
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,0.5,1.02
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,1.5,1.18
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,2.5,1.57
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,3.5,2.4
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,4.5,4.2
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,5.5,8.0
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Over,6.5,14.0
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,0.5,14.0
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,1.5,4.8
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,2.5,2.35
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,3.5,1.56
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,4.5,1.22
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,5.5,1.07
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,alternate_totals,Under,6.5,1.02
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,btts,Yes,,1.49
+2026-12-13T08:24:29+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,draftkings,,btts,No,,2.6
