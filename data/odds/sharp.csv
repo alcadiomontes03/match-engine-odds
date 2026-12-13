@@ -1631,3 +1631,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Athletic Bilbao,,2.16
 2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Deportivo La Coruña,,3.65
 2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Draw,,3.47
+2026-12-13T15:16:55+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,pinnacle,2026-12-13T15:16:48Z,h2h,AS Monaco,,3.04
+2026-12-13T15:16:55+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,pinnacle,2026-12-13T15:16:48Z,h2h,Rennes,,2.33
+2026-12-13T15:16:55+00:00,late,Ligue1,1500f530acbfb0418a5b192d23c0fb31,2026-12-13T16:15:00Z,Rennes,AS Monaco,pinnacle,2026-12-13T15:16:48Z,h2h,Draw,,3.74
