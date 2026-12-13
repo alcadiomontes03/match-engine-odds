@@ -1613,3 +1613,15 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T12:05:42+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T12:05:31Z,h2h,CA Osasuna,,21.31
 2026-12-13T12:05:42+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T12:05:31Z,h2h,Real Madrid,,1.12
 2026-12-13T12:05:42+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T12:05:31Z,h2h,Draw,,11.0
+2026-12-13T12:55:54+00:00,late,PL,2c8e89da011b4cea07b855999e1af51d,2026-12-13T14:00:00Z,Arsenal,Bournemouth,pinnacle,2026-12-13T12:55:40Z,h2h,Arsenal,,1.66
+2026-12-13T12:55:54+00:00,late,PL,2c8e89da011b4cea07b855999e1af51d,2026-12-13T14:00:00Z,Arsenal,Bournemouth,pinnacle,2026-12-13T12:55:40Z,h2h,Bournemouth,,5.33
+2026-12-13T12:55:54+00:00,late,PL,2c8e89da011b4cea07b855999e1af51d,2026-12-13T14:00:00Z,Arsenal,Bournemouth,pinnacle,2026-12-13T12:55:40Z,h2h,Draw,,4.14
+2026-12-13T12:55:54+00:00,late,PL,4ca33aecfb8b326b3972b8d72f3ee179,2026-12-13T14:00:00Z,Brighton and Hove Albion,Everton,pinnacle,2026-12-13T12:55:40Z,h2h,Brighton and Hove Albion,,1.79
+2026-12-13T12:55:54+00:00,late,PL,4ca33aecfb8b326b3972b8d72f3ee179,2026-12-13T14:00:00Z,Brighton and Hove Albion,Everton,pinnacle,2026-12-13T12:55:40Z,h2h,Everton,,4.76
+2026-12-13T12:55:54+00:00,late,PL,4ca33aecfb8b326b3972b8d72f3ee179,2026-12-13T14:00:00Z,Brighton and Hove Albion,Everton,pinnacle,2026-12-13T12:55:40Z,h2h,Draw,,3.81
+2026-12-13T12:55:54+00:00,late,PL,34d1c7380c6c304f12e434c3c87e430f,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,pinnacle,2026-12-13T12:55:40Z,h2h,Nottingham Forest,,2.14
+2026-12-13T12:55:54+00:00,late,PL,34d1c7380c6c304f12e434c3c87e430f,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,pinnacle,2026-12-13T12:55:40Z,h2h,Sunderland,,4.08
+2026-12-13T12:55:54+00:00,late,PL,34d1c7380c6c304f12e434c3c87e430f,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,pinnacle,2026-12-13T12:55:40Z,h2h,Draw,,3.2
+2026-12-13T12:55:54+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,pinnacle,2026-12-13T12:55:45Z,h2h,Lille,,2.37
+2026-12-13T12:55:54+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,pinnacle,2026-12-13T12:55:45Z,h2h,Lorient,,3.45
+2026-12-13T12:55:54+00:00,late,Ligue1,3403ebd7d24ba00a0205b0cca08611cf,2026-12-13T14:00:00Z,Lorient,Lille,pinnacle,2026-12-13T12:55:45Z,h2h,Draw,,3.19
