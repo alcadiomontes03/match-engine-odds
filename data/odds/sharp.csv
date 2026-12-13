@@ -1628,3 +1628,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T13:26:05+00:00,late,Bundesliga,dba24353ff38d17b5b91f4394c6fbec9,2026-12-13T14:30:00Z,FSV Mainz 05,SC Freiburg,pinnacle,2026-12-13T13:25:58Z,h2h,FSV Mainz 05,,2.56
 2026-12-13T13:26:05+00:00,late,Bundesliga,dba24353ff38d17b5b91f4394c6fbec9,2026-12-13T14:30:00Z,FSV Mainz 05,SC Freiburg,pinnacle,2026-12-13T13:25:58Z,h2h,SC Freiburg,,2.91
 2026-12-13T13:26:05+00:00,late,Bundesliga,dba24353ff38d17b5b91f4394c6fbec9,2026-12-13T14:30:00Z,FSV Mainz 05,SC Freiburg,pinnacle,2026-12-13T13:25:58Z,h2h,Draw,,3.45
+2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Athletic Bilbao,,2.16
+2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Deportivo La Coruña,,3.65
+2026-12-13T14:16:31+00:00,late,LaLiga,fa2083aa036ed501e5e8290041f38046,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Bilbao,pinnacle,2026-12-13T14:16:21Z,h2h,Draw,,3.47
