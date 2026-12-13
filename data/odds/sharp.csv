@@ -1598,3 +1598,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,pinnacle,2026-12-13T09:34:41Z,h2h,Getafe,,6.39
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,pinnacle,2026-12-13T09:34:41Z,h2h,Real Sociedad,,1.56
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,pinnacle,2026-12-13T09:34:41Z,h2h,Draw,,4.3
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,pinnacle,2026-12-13T10:34:41Z,h2h,Bayer Leverkusen,,1.93
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,pinnacle,2026-12-13T10:34:41Z,h2h,Werder Bremen,,3.72
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,pinnacle,2026-12-13T10:34:41Z,h2h,Draw,,4.14

@@ -8480,3 +8480,30 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,draftkings,,alternate_totals,Under,5.5,1.04
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,draftkings,,btts,Yes,,1.91
 2026-12-13T09:34:50+00:00,late,LaLiga,b3903b03cf419718be3c7cdb35cc803d,2026-12-13T17:30:00Z,Real Sociedad,Getafe,draftkings,,btts,No,,1.87
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,2026-12-13T10:34:29Z,h2h,Bayer Leverkusen,,1.87
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,2026-12-13T10:34:29Z,h2h,Werder Bremen,,3.45
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,2026-12-13T10:34:29Z,h2h,Draw,,3.9
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Bayer Leverkusen,-0.25,1.69
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Bayer Leverkusen,-0.5,1.91
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Bayer Leverkusen,-0.75,2.15
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Bayer Leverkusen,-1.0,2.65
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Werder Bremen,0.25,2.2
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Werder Bremen,0.5,1.91
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Werder Bremen,0.75,1.71
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_spreads,Werder Bremen,1.0,1.5
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,1.5,1.11
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,2.5,1.36
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,3.5,1.91
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,4.5,3.0
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,5.5,5.0
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,6.5,9.0
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Over,7.5,16.0
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,1.5,6.5
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,2.5,3.1
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,3.5,1.87
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,4.5,1.38
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,5.5,1.15
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,6.5,1.06
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,alternate_totals,Under,7.5,1.01
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,btts,Yes,,1.35
+2026-12-13T10:35:03+00:00,late,Bundesliga,142ab5c4e101ef1b5f5213d6d686ef2e,2026-12-13T18:30:00Z,Werder Bremen,Bayer Leverkusen,draftkings,,btts,No,,3.15
