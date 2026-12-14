@@ -1,0 +1,259 @@
+{
+ "E0": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Arsenal v Bournemouth (2026-12-13); Sunderland v Nott'm Forest (2026-12-13); Brighton v Everton (2026-12-13); Crystal Palace v Man United (2026-12-13); Liverpool v Leeds (2026-12-12); Man City v Chelsea (2026-12-12) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.208"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "0.965"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.545"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.060 over 27 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.75, actual 2.71 over 90 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 0.9647317602982479,
+  "home_adv": 0.2084152643559986,
+  "rho": -0.05,
+  "n_matches": 1120,
+  "n_extra": 0,
+  "fd_last": "2026-12-06",
+  "n_market_target": 1120,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Coventry",
+   "Hull",
+   "Ipswich"
+  ]
+ },
+ "SP1": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Levante v Alaves (2026-12-12); Elche v Sevilla (2026-12-11); Betis v Santander (2026-12-12); Ath Madrid v Valencia (2026-12-13); Malaga v Barcelona (2026-12-12); Real Madrid v Osasuna (2026-12-13) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.275"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.077"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.849"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.074 over 29 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.06, actual 3.06 over 83 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [
+   "Vallecano v Ath Bilbao marked postponed but played 10/10/2026 (0-5)"
+  ],
+  "level_factor": 1.0768129842880967,
+  "home_adv": 0.2751407156315536,
+  "rho": -0.05,
+  "n_matches": 1135,
+  "n_extra": 0,
+  "fd_last": "2026-12-07",
+  "n_market_target": 1135,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "La Coruna",
+   "Malaga",
+   "Santander"
+  ]
+ },
+ "D1": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: M'gladbach v Ein Frankfurt (2026-12-12); Werder Bremen v Leverkusen (2026-12-13); FC Koln v RB Leipzig (2026-12-12); Hoffenheim v Bayern Munich (2026-12-13); Stuttgart v Union Berlin (2026-12-12); Dortmund v Augsburg (2026-12-12) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.230"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.044"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.790"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.058 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.38, actual 3.24 over 72 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0440606021077001,
+  "home_adv": 0.2299412397866284,
+  "rho": -0.05,
+  "n_matches": 901,
+  "n_extra": 0,
+  "fd_last": "2026-12-06",
+  "n_market_target": 901,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Elversberg",
+   "Paderborn",
+   "Schalke 04"
+  ]
+ },
+ "F1": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Auxerre v Toulouse (2026-12-11); Rennes v Monaco (2026-12-13); Lorient v Lille (2026-12-13); Le Havre v Le Mans (2026-12-12); Paris SG v Paris FC (2026-12-12); Angers v Strasbourg (2026-12-12) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.199"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.023"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.754"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.057 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.97, actual 3.03 over 72 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0226309403862899,
+  "home_adv": 0.1991849219873059,
+  "rho": -0.05,
+  "n_matches": 900,
+  "n_extra": 0,
+  "fd_last": "2026-12-06",
+  "n_market_target": 900,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Le Mans",
+   "Troyes"
+  ]
+ }
+}
