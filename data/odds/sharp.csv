@@ -1655,3 +1655,90 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,CA Osasuna,,21.14
 2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,Real Madrid,,1.12
 2026-12-13T18:58:00+00:00,late,LaLiga,b0e098cb07f4916a905fbc0863b15492,2026-12-13T20:00:00Z,Real Madrid,CA Osasuna,pinnacle,2026-12-13T18:57:44Z,h2h,Draw,,10.91
+2026-12-15T08:21:08+00:00,weekly,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-15T08:21:07Z,h2h,Brentford,,1.95
+2026-12-15T08:21:08+00:00,weekly,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-15T08:21:07Z,h2h,Newcastle United,,3.73
+2026-12-15T08:21:08+00:00,weekly,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.99
+2026-12-15T08:21:08+00:00,weekly,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-15T08:21:07Z,h2h,Bournemouth,,1.39
+2026-12-15T08:21:08+00:00,weekly,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-15T08:21:07Z,h2h,Coventry City,,8.25
+2026-12-15T08:21:08+00:00,weekly,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,5.1
+2026-12-15T08:21:08+00:00,weekly,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-15T08:21:07Z,h2h,Fulham,,4.44
+2026-12-15T08:21:08+00:00,weekly,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-15T08:21:07Z,h2h,Leeds United,,1.83
+2026-12-15T08:21:08+00:00,weekly,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.81
+2026-12-15T08:21:08+00:00,weekly,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-15T08:21:07Z,h2h,Hull City,,9.97
+2026-12-15T08:21:08+00:00,weekly,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-15T08:21:07Z,h2h,Manchester City,,1.25
+2026-12-15T08:21:08+00:00,weekly,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,7.17
+2026-12-15T08:21:08+00:00,weekly,PL,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,pinnacle,2026-12-15T08:21:07Z,h2h,Liverpool,,1.91
+2026-12-15T08:21:08+00:00,weekly,PL,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,pinnacle,2026-12-15T08:21:07Z,h2h,Tottenham Hotspur,,3.88
+2026-12-15T08:21:08+00:00,weekly,PL,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.99
+2026-12-15T08:21:08+00:00,weekly,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-15T08:21:07Z,h2h,Brighton and Hove Albion,,1.33
+2026-12-15T08:21:08+00:00,weekly,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-15T08:21:07Z,h2h,Ipswich Town,,9.32
+2026-12-15T08:21:08+00:00,weekly,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,5.74
+2026-12-15T08:21:08+00:00,weekly,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-15T08:21:07Z,h2h,Crystal Palace,,3.2
+2026-12-15T08:21:08+00:00,weekly,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-15T08:21:07Z,h2h,Sunderland,,2.34
+2026-12-15T08:21:08+00:00,weekly,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.45
+2026-12-15T08:21:08+00:00,weekly,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-15T08:21:07Z,h2h,Everton,,3.67
+2026-12-15T08:21:08+00:00,weekly,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-15T08:21:07Z,h2h,Nottingham Forest,,2.14
+2026-12-15T08:21:08+00:00,weekly,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.43
+2026-12-15T08:21:08+00:00,weekly,PL,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,2026-12-15T08:21:07Z,h2h,Arsenal,,1.37
+2026-12-15T08:21:08+00:00,weekly,PL,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,2026-12-15T08:21:07Z,h2h,Manchester United,,8.06
+2026-12-15T08:21:08+00:00,weekly,PL,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,5.52
+2026-12-15T08:21:08+00:00,weekly,PL,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,2026-12-15T08:21:07Z,h2h,Aston Villa,,3.48
+2026-12-15T08:21:08+00:00,weekly,PL,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,2026-12-15T08:21:07Z,h2h,Chelsea,,2.03
+2026-12-15T08:21:08+00:00,weekly,PL,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,2026-12-15T08:21:07Z,h2h,Draw,,3.88
+2026-12-15T08:21:08+00:00,weekly,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-15T08:20:41Z,h2h,Real Racing Club de Santander,,5.64
+2026-12-15T08:21:08+00:00,weekly,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-15T08:20:41Z,h2h,Sevilla,,1.53
+2026-12-15T08:21:08+00:00,weekly,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,4.87
+2026-12-15T08:21:08+00:00,weekly,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-15T08:20:41Z,h2h,Espanyol,,3.68
+2026-12-15T08:21:08+00:00,weekly,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-15T08:20:41Z,h2h,Valencia,,2.13
+2026-12-15T08:21:08+00:00,weekly,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.45
+2026-12-15T08:21:08+00:00,weekly,LaLiga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,pinnacle,2026-12-15T08:20:41Z,h2h,CA Osasuna,,3.11
+2026-12-15T08:21:08+00:00,weekly,LaLiga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,pinnacle,2026-12-15T08:20:41Z,h2h,Villarreal,,2.28
+2026-12-15T08:21:08+00:00,weekly,LaLiga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.69
+2026-12-15T08:21:08+00:00,weekly,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-15T08:20:41Z,h2h,Barcelona,,1.13
+2026-12-15T08:21:08+00:00,weekly,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-15T08:20:41Z,h2h,Real Sociedad,,17.15
+2026-12-15T08:21:08+00:00,weekly,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,10.76
+2026-12-15T08:21:08+00:00,weekly,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-15T08:20:41Z,h2h,Málaga,,5.35
+2026-12-15T08:21:08+00:00,weekly,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-15T08:20:41Z,h2h,Rayo Vallecano,,1.62
+2026-12-15T08:21:08+00:00,weekly,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,4.3
+2026-12-15T08:21:08+00:00,weekly,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Atlético Madrid,,1.93
+2026-12-15T08:21:08+00:00,weekly,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Celta Vigo,,4.24
+2026-12-15T08:21:08+00:00,weekly,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.61
+2026-12-15T08:21:08+00:00,weekly,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,pinnacle,2026-12-15T08:20:41Z,h2h,Alavés,,1.79
+2026-12-15T08:21:08+00:00,weekly,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,pinnacle,2026-12-15T08:20:41Z,h2h,Elche CF,,4.87
+2026-12-15T08:21:08+00:00,weekly,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.7
+2026-12-15T08:21:08+00:00,weekly,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,pinnacle,2026-12-15T08:20:41Z,h2h,Getafe,,2.48
+2026-12-15T08:21:08+00:00,weekly,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,pinnacle,2026-12-15T08:20:41Z,h2h,Levante,,3.19
+2026-12-15T08:21:08+00:00,weekly,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.2
+2026-12-15T08:21:08+00:00,weekly,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Deportivo La Coruña,,9.48
+2026-12-15T08:21:08+00:00,weekly,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Real Madrid,,1.29
+2026-12-15T08:21:08+00:00,weekly,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,6.28
+2026-12-15T08:21:08+00:00,weekly,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-15T08:20:41Z,h2h,Athletic Bilbao,,2.03
+2026-12-15T08:21:08+00:00,weekly,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-15T08:20:41Z,h2h,Real Betis,,3.54
+2026-12-15T08:21:08+00:00,weekly,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-15T08:20:41Z,h2h,Draw,,3.83
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-15T08:20:55Z,h2h,Bayern Munich,,1.35
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-15T08:20:55Z,h2h,Werder Bremen,,7.52
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,6.09
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-15T08:20:55Z,h2h,1. FC Köln,,3.58
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-15T08:20:55Z,h2h,FSV Mainz 05,,2.0
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,3.97
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-15T08:20:55Z,h2h,Augsburg,,1.65
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-15T08:20:55Z,h2h,SC Paderborn,,4.63
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,4.68
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-15T08:20:55Z,h2h,Bayer Leverkusen,,1.47
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-15T08:20:55Z,h2h,Eintracht Frankfurt,,5.72
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,5.55
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-15T08:20:55Z,h2h,Elversberg,,1.8
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-15T08:20:55Z,h2h,Hamburger SV,,4.19
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,4.19
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-15T08:20:55Z,h2h,Borussia Dortmund,,2.9
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-15T08:20:55Z,h2h,RB Leipzig,,2.22
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,4.23
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-15T08:20:55Z,h2h,SC Freiburg,,2.02
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-15T08:20:55Z,h2h,VfB Stuttgart,,3.63
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,3.83
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,pinnacle,2026-12-15T08:20:55Z,h2h,TSG Hoffenheim,,1.8
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,pinnacle,2026-12-15T08:20:55Z,h2h,Union Berlin,,3.88
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,4.55
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,pinnacle,2026-12-15T08:20:55Z,h2h,Borussia Monchengladbach,,3.09
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,pinnacle,2026-12-15T08:20:55Z,h2h,FC Schalke 04,,2.2
+2026-12-15T08:21:08+00:00,weekly,Bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,pinnacle,2026-12-15T08:20:55Z,h2h,Draw,,3.96
