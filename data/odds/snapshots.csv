@@ -8745,3 +8745,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-18T15:38:30+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,,alternate_totals,Under,7.5,1.03
 2026-12-18T15:38:30+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,,btts,Yes,,1.47
 2026-12-18T15:38:30+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,,btts,No,,2.7
+2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,2026-12-18T18:28:39Z,h2h,Bayern Munich,,1.26
+2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,2026-12-18T18:28:39Z,h2h,Werder Bremen,,8.5
+2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,draftkings,2026-12-18T18:28:39Z,h2h,Draw,,6.0
