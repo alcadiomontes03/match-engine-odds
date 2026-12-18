@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-18T20:05:57+00:00",
+ "utc": "2026-12-18T23:42:53+00:00",
  "markets": "h2h",
  "bookmakers": "draftkings",
  "leagues": {
@@ -20,8 +20,8 @@
    "due_late": 0
   },
   "Bundesliga": {
-   "events_from_api": 18,
-   "after_team_filter": 18,
+   "events_from_api": 17,
+   "after_team_filter": 17,
    "team_filter": [],
    "due_weekly": 8,
    "weekly_done": true,
