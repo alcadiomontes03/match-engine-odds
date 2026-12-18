@@ -195,16 +195,6 @@
   "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
- "2d7a5b011f0c4376e6b5ecf66eb23c38": {
-  "away": "Paris Saint Germain",
-  "commence": "2026-12-04T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Toulouse",
-  "late": "2026-12-04T19:04:17+00:00",
-  "late_final": true,
-  "side": "2026-12-04T19:04:17+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
- },
  "2d7cee4a6e6a6632dd46f252c9e379f2": {
   "away": "Angers",
   "commence": "2026-12-05T19:45:00Z",
@@ -286,16 +276,6 @@
   "comp": "LaLiga",
   "home": "Valencia",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "4535d59d6670cc8342d5e6b40ce76fb4": {
-  "away": "SC Paderborn",
-  "commence": "2026-12-04T19:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Bayern Munich",
-  "late": "2026-12-04T19:04:17+00:00",
-  "late_final": true,
-  "side": "2026-12-04T19:04:17+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
  },
  "47bfe91f9fbf172b58a05ba2416f2f32": {
   "away": "Sevilla",
@@ -644,16 +624,6 @@
   "late_final": true,
   "side": "2026-12-12T18:58:27+00:00",
   "weekly": "2026-12-07T15:59:40+00:00"
- },
- "ae879dadcd548f1a496b6751b4d85bff": {
-  "away": "Espanyol",
-  "commence": "2026-12-04T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Alav\u00e9s",
-  "late": "2026-12-04T19:04:17+00:00",
-  "late_final": true,
-  "side": "2026-12-04T19:04:17+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
  },
  "b0e098cb07f4916a905fbc0863b15492": {
   "away": "CA Osasuna",
