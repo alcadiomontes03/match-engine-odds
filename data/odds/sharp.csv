@@ -1748,3 +1748,33 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-18T18:29:18Z,h2h,Bayern Munich,,1.29
 2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-18T18:29:18Z,h2h,Werder Bremen,,9.36
 2026-12-18T18:29:20+00:00,late,Bundesliga,026080c40e97796947786400a5843ec9,2026-12-18T19:30:00Z,Bayern Munich,Werder Bremen,pinnacle,2026-12-18T18:29:18Z,h2h,Draw,,6.54
+2026-12-19T08:38:08+00:00,late,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-19T08:37:51Z,h2h,Brentford,,2.05
+2026-12-19T08:38:08+00:00,late,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-19T08:37:51Z,h2h,Newcastle United,,3.65
+2026-12-19T08:38:08+00:00,late,PL,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,pinnacle,2026-12-19T08:37:51Z,h2h,Draw,,3.78
+2026-12-19T08:38:08+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T08:37:52Z,h2h,Bournemouth,,1.43
+2026-12-19T08:38:08+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T08:37:52Z,h2h,Coventry City,,7.85
+2026-12-19T08:38:08+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T08:37:52Z,h2h,Draw,,5.01
+2026-12-19T08:38:08+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T08:37:51Z,h2h,Fulham,,4.52
+2026-12-19T08:38:08+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T08:37:51Z,h2h,Leeds United,,1.91
+2026-12-19T08:38:08+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T08:37:51Z,h2h,Draw,,3.56
+2026-12-19T08:38:08+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T08:37:51Z,h2h,Hull City,,13.04
+2026-12-19T08:38:08+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T08:37:51Z,h2h,Manchester City,,1.21
+2026-12-19T08:38:08+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T08:37:51Z,h2h,Draw,,7.67
+2026-12-19T08:38:08+00:00,late,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-19T08:37:52Z,h2h,Real Racing Club de Santander,,6.68
+2026-12-19T08:38:08+00:00,late,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-19T08:37:52Z,h2h,Sevilla,,1.45
+2026-12-19T08:38:08+00:00,late,LaLiga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,pinnacle,2026-12-19T08:37:52Z,h2h,Draw,,5.12
+2026-12-19T08:38:08+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T08:37:52Z,h2h,Espanyol,,3.58
+2026-12-19T08:38:08+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T08:37:52Z,h2h,Valencia,,2.21
+2026-12-19T08:38:08+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T08:37:52Z,h2h,Draw,,3.35
+2026-12-19T08:38:08+00:00,late,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-19T08:38:08Z,h2h,1. FC Köln,,3.45
+2026-12-19T08:38:08+00:00,late,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-19T08:38:08Z,h2h,FSV Mainz 05,,2.07
+2026-12-19T08:38:08+00:00,late,Bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,pinnacle,2026-12-19T08:38:08Z,h2h,Draw,,3.88
+2026-12-19T08:38:08+00:00,late,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-19T08:38:08Z,h2h,Augsburg,,1.55
+2026-12-19T08:38:08+00:00,late,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-19T08:38:08Z,h2h,SC Paderborn,,5.33
+2026-12-19T08:38:08+00:00,late,Bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,pinnacle,2026-12-19T08:38:08Z,h2h,Draw,,4.95
+2026-12-19T08:38:08+00:00,late,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-19T08:38:08Z,h2h,Bayer Leverkusen,,1.44
+2026-12-19T08:38:08+00:00,late,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-19T08:38:08Z,h2h,Eintracht Frankfurt,,6.04
+2026-12-19T08:38:08+00:00,late,Bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,pinnacle,2026-12-19T08:38:08Z,h2h,Draw,,5.7
+2026-12-19T08:38:08+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T08:38:08Z,h2h,Elversberg,,1.75
+2026-12-19T08:38:08+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T08:38:08Z,h2h,Hamburger SV,,4.46
+2026-12-19T08:38:08+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T08:38:08Z,h2h,Draw,,4.23
