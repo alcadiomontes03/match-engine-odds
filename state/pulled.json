@@ -52,16 +52,6 @@
   "side": "2026-12-19T08:38:08+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "08bc048e18105e5b3e41fae5d67a0500": {
-  "away": "Hamburger SV",
-  "commence": "2026-12-05T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Union Berlin",
-  "late": "2026-12-05T13:31:51+00:00",
-  "late_final": true,
-  "side": "2026-12-05T09:51:01+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
- },
  "0914c4bf6d6a0d17ddd946b34b4e8912": {
   "away": "Manchester City",
   "commence": "2026-12-05T20:00:00Z",
@@ -179,16 +169,6 @@
   "late_final": true,
   "side": "2026-12-13T07:54:01+00:00",
   "weekly": "2026-12-07T15:59:40+00:00"
- },
- "2d1c66b6eb335336d2dd0739e090ed37": {
-  "away": "TSG Hoffenheim",
-  "commence": "2026-12-05T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "SC Freiburg",
-  "late": "2026-12-05T13:31:51+00:00",
-  "late_final": true,
-  "side": "2026-12-05T09:51:01+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
  },
  "2d7cee4a6e6a6632dd46f252c9e379f2": {
   "away": "Angers",
@@ -320,16 +300,6 @@
   "comp": "PL",
   "home": "Nottingham Forest",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "5089643216359c9456d425930e6c57d9": {
-  "away": "1. FC K\u00f6ln",
-  "commence": "2026-12-05T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Augsburg",
-  "late": "2026-12-05T13:31:51+00:00",
-  "late_final": true,
-  "side": "2026-12-05T09:51:01+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
  },
  "52a005e23716872fc40b6471bdfcc80f": {
   "away": "Real Racing Club de Santander",
@@ -617,16 +587,6 @@
   "side": "2026-12-05T12:01:36+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
- "a7ef7acc0225e0ff03816f515299f248": {
-  "away": "Borussia Monchengladbach",
-  "commence": "2026-12-05T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Bayer Leverkusen",
-  "late": "2026-12-05T13:31:51+00:00",
-  "late_final": true,
-  "side": "2026-12-05T09:51:01+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
- },
  "a8e014bd2e0d084e5f8aacd32f7e046f": {
   "away": "Troyes",
   "commence": "2026-12-12T19:45:00Z",
@@ -738,16 +698,6 @@
   "late": "2026-12-06T15:26:11+00:00",
   "late_final": true,
   "side": "2026-12-06T08:34:12+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
- },
- "cd71180a378c01105112f52d2764b922": {
-  "away": "FSV Mainz 05",
-  "commence": "2026-12-05T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "RB Leipzig",
-  "late": "2026-12-05T13:31:51+00:00",
-  "late_final": true,
-  "side": "2026-12-05T09:51:01+00:00",
   "weekly": "2026-11-30T15:01:01+00:00"
  },
  "d77966ec6ba0c8de6c15541c939b1485": {
