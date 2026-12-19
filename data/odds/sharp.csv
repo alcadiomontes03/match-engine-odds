@@ -1808,3 +1808,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T13:29:36Z,h2h,Elversberg,,1.7
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T13:29:36Z,h2h,Hamburger SV,,4.78
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,pinnacle,2026-12-19T13:29:36Z,h2h,Draw,,4.26
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T13:59:44Z,h2h,Bournemouth,,1.45
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T13:59:44Z,h2h,Coventry City,,7.33
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,pinnacle,2026-12-19T13:59:44Z,h2h,Draw,,4.86
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T13:59:44Z,h2h,Fulham,,4.74
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T13:59:44Z,h2h,Leeds United,,1.88
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,pinnacle,2026-12-19T13:59:44Z,h2h,Draw,,3.52
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Hull City,,11.28
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Manchester City,,1.23
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Draw,,7.49

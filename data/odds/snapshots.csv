@@ -9140,3 +9140,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,draftkings,2026-12-19T13:29:10Z,h2h,Elversberg,,1.65
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,draftkings,2026-12-19T13:29:10Z,h2h,Hamburger SV,,4.4
 2026-12-19T13:29:37+00:00,late,Bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,draftkings,2026-12-19T13:29:10Z,h2h,Draw,,4.1
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,draftkings,2026-12-19T13:59:21Z,h2h,Bournemouth,,1.41
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,draftkings,2026-12-19T13:59:21Z,h2h,Coventry City,,7.5
+2026-12-19T13:59:48+00:00,late,PL,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,draftkings,2026-12-19T13:59:21Z,h2h,Draw,,4.9
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,draftkings,2026-12-19T13:59:21Z,h2h,Fulham,,4.7
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,draftkings,2026-12-19T13:59:21Z,h2h,Leeds United,,1.87
+2026-12-19T13:59:48+00:00,late,PL,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,draftkings,2026-12-19T13:59:21Z,h2h,Draw,,3.35
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,draftkings,2026-12-19T13:59:21Z,h2h,Hull City,,12.0
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,draftkings,2026-12-19T13:59:21Z,h2h,Manchester City,,1.2
+2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,draftkings,2026-12-19T13:59:21Z,h2h,Draw,,7.5
