@@ -1829,3 +1829,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-19T16:30:51+00:00,late,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-19T16:30:41Z,h2h,Borussia Dortmund,,3.62
 2026-12-19T16:30:51+00:00,late,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-19T16:30:41Z,h2h,RB Leipzig,,1.91
 2026-12-19T16:30:51+00:00,late,Bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,pinnacle,2026-12-19T16:30:41Z,h2h,Draw,,4.38
+2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Barcelona,,1.14
+2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Real Sociedad,,16.85
+2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Draw,,10.26
