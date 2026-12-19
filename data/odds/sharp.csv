@@ -1817,3 +1817,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Hull City,,11.28
 2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Manchester City,,1.23
 2026-12-19T13:59:48+00:00,late,PL,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,pinnacle,2026-12-19T13:59:44Z,h2h,Draw,,7.49
+2026-12-19T14:10:11+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T14:10:04Z,h2h,Espanyol,,3.54
+2026-12-19T14:10:11+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T14:10:04Z,h2h,Valencia,,2.26
+2026-12-19T14:10:11+00:00,late,LaLiga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,pinnacle,2026-12-19T14:10:04Z,h2h,Draw,,3.33
