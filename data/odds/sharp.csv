@@ -1847,3 +1847,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-20T06:33:58+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T06:33:44Z,h2h,SC Freiburg,,2.03
 2026-12-20T06:33:58+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T06:33:44Z,h2h,VfB Stuttgart,,3.65
 2026-12-20T06:33:58+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T06:33:44Z,h2h,Draw,,3.77
+2026-12-20T07:24:11+00:00,late,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-20T07:24:04Z,h2h,Atlético Madrid,,2.08
+2026-12-20T07:24:11+00:00,late,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-20T07:24:04Z,h2h,Celta Vigo,,3.95
+2026-12-20T07:24:11+00:00,late,LaLiga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,pinnacle,2026-12-20T07:24:04Z,h2h,Draw,,3.36
