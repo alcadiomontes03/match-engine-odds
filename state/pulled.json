@@ -80,16 +80,6 @@
   "home": "Levante",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
- "24d5861f7f820bd4e070deaaa063fac9": {
-  "away": "Real Betis",
-  "commence": "2026-12-06T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Atl\u00e9tico Madrid",
-  "late": "2026-12-06T18:56:57+00:00",
-  "late_final": true,
-  "side": "2026-12-06T12:04:50+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
- },
  "26db0f34cd9185b4ee432fa46b96cbcb": {
   "away": "Atl\u00e9tico Madrid",
   "commence": "2026-12-20T15:15:00Z",
@@ -109,16 +99,6 @@
   "late_final": true,
   "side": "2026-12-20T05:33:24+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "2c07c0c3ca22cd045e140f4054b91323": {
-  "away": "Nice",
-  "commence": "2026-12-06T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Marseille",
-  "late": "2026-12-06T18:46:50+00:00",
-  "late_final": true,
-  "side": "2026-12-06T11:54:43+00:00",
-  "weekly": "2026-11-30T15:01:01+00:00"
  },
  "2c8e89da011b4cea07b855999e1af51d": {
   "away": "Bournemouth",
