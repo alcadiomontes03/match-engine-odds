@@ -1832,3 +1832,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Barcelona,,1.14
 2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Real Sociedad,,16.85
 2026-12-19T19:01:15+00:00,late,LaLiga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,pinnacle,2026-12-19T19:01:10Z,h2h,Draw,,10.26
+2026-12-20T05:33:24+00:00,late,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-20T05:33:02Z,h2h,Málaga,,6.05
+2026-12-20T05:33:24+00:00,late,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-20T05:33:02Z,h2h,Rayo Vallecano,,1.54
+2026-12-20T05:33:24+00:00,late,LaLiga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,pinnacle,2026-12-20T05:33:02Z,h2h,Draw,,4.52
