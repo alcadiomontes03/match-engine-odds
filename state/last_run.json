@@ -1,11 +1,11 @@
 {
- "utc": "2026-12-20T18:27:50+00:00",
+ "utc": "2026-12-20T18:37:52+00:00",
  "markets": "h2h",
  "bookmakers": "draftkings",
  "leagues": {
   "PL": {
-   "events_from_api": 13,
-   "after_team_filter": 13,
+   "events_from_api": 12,
+   "after_team_filter": 12,
    "team_filter": [],
    "due_weekly": 10,
    "weekly_done": true,
