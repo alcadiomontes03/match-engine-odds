@@ -1871,3 +1871,12 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-20T12:05:41+00:00,late,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-20T12:05:24Z,h2h,Deportivo La Coruña,,13.65
 2026-12-20T12:05:41+00:00,late,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-20T12:05:24Z,h2h,Real Madrid,,1.2
 2026-12-20T12:05:41+00:00,late,LaLiga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,pinnacle,2026-12-20T12:05:24Z,h2h,Draw,,7.86
+2026-12-20T12:55:54+00:00,late,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-20T12:55:45Z,h2h,Brighton and Hove Albion,,1.29
+2026-12-20T12:55:54+00:00,late,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-20T12:55:45Z,h2h,Ipswich Town,,10.94
+2026-12-20T12:55:54+00:00,late,PL,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,2026-12-20T12:55:45Z,h2h,Draw,,6.09
+2026-12-20T12:55:54+00:00,late,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-20T12:55:45Z,h2h,Crystal Palace,,3.15
+2026-12-20T12:55:54+00:00,late,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-20T12:55:45Z,h2h,Sunderland,,2.48
+2026-12-20T12:55:54+00:00,late,PL,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,2026-12-20T12:55:45Z,h2h,Draw,,3.29
+2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Everton,,3.41
+2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Nottingham Forest,,2.34
+2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Draw,,3.28
