@@ -1880,3 +1880,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Everton,,3.41
 2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Nottingham Forest,,2.34
 2026-12-20T12:55:54+00:00,late,PL,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,2026-12-20T12:55:45Z,h2h,Draw,,3.28
+2026-12-20T13:26:04+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T13:25:55Z,h2h,SC Freiburg,,2.09
+2026-12-20T13:26:04+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T13:25:55Z,h2h,VfB Stuttgart,,3.58
+2026-12-20T13:26:04+00:00,late,Bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,pinnacle,2026-12-20T13:25:55Z,h2h,Draw,,3.71
