@@ -9374,3 +9374,53 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-20T08:34:25+00:00,late,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,draftkings,,alternate_totals,Under,6.5,1.04
 2026-12-20T08:34:25+00:00,late,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,draftkings,,btts,Yes,,1.43
 2026-12-20T08:34:25+00:00,late,Bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,draftkings,,btts,No,,2.85
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,2026-12-20T09:33:49Z,h2h,Alavés,,1.8
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,2026-12-20T09:33:49Z,h2h,Elche CF,,4.5
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,2026-12-20T09:33:49Z,h2h,Draw,,3.65
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,2026-12-20T09:33:49Z,h2h,Getafe,,2.45
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,2026-12-20T09:33:49Z,h2h,Levante,,3.05
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,2026-12-20T09:33:49Z,h2h,Draw,,3.15
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Alavés,-1.0,2.4
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Alavés,-0.75,1.95
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Alavés,-0.5,1.74
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Alavés,-0.25,1.54
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Elche CF,1.0,1.5
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Elche CF,0.75,1.74
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Elche CF,0.5,1.95
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_spreads,Elche CF,0.25,2.35
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,0.5,1.04
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,1.5,1.29
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,2.5,1.83
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,3.5,3.1
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,4.5,5.75
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Over,5.5,11.0
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,0.5,10.5
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,1.5,3.65
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,2.5,1.95
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,3.5,1.37
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,4.5,1.13
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,alternate_totals,Under,5.5,1.04
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,btts,Yes,,1.74
+2026-12-20T09:34:40+00:00,late,LaLiga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,draftkings,,btts,No,,2.1
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Getafe,-0.5,2.35
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Getafe,-0.25,2.0
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Getafe,0.0,1.69
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Getafe,0.25,1.49
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Levante,0.5,1.54
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Levante,0.25,1.71
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Levante,0.0,2.05
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_spreads,Levante,-0.25,2.45
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,0.5,1.06
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,1.5,1.36
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,2.5,2.05
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,3.5,3.7
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,4.5,7.0
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Over,5.5,14.0
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,0.5,9.0
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,1.5,3.15
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,2.5,1.74
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,3.5,1.29
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,4.5,1.1
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,alternate_totals,Under,5.5,1.02
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,btts,Yes,,1.77
+2026-12-20T09:34:40+00:00,late,LaLiga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,draftkings,,btts,No,,2.0
