@@ -1,0 +1,259 @@
+{
+ "E0": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Man City v Hull (2026-12-19); Nott'm Forest v Everton (2026-12-20); Arsenal v Man United (2026-12-20); Leeds v Fulham (2026-12-19); Liverpool v Tottenham (2026-12-19); Sunderland v Crystal Palace (2026-12-20) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.199"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "0.986"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.546"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.068 over 27 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.81, actual 2.69 over 90 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 0.9858829165492727,
+  "home_adv": 0.1988182076242759,
+  "rho": -0.05,
+  "n_matches": 1121,
+  "n_extra": 0,
+  "fd_last": "2026-12-14",
+  "n_market_target": 1121,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Coventry",
+   "Hull",
+   "Ipswich"
+  ]
+ },
+ "SP1": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Osasuna v Villarreal (2026-12-19); Celta v Ath Madrid (2026-12-20); Vallecano v Malaga (2026-12-20); Valencia v Espanol (2026-12-19); Sevilla v Santander (2026-12-19); Alaves v Elche (2026-12-20) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.271"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.073"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.860"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.095 over 29 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.07, actual 3.00 over 83 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [
+   "Vallecano v Ath Bilbao marked postponed but played 10/10/2026 (0-5)"
+  ],
+  "level_factor": 1.073017502019177,
+  "home_adv": 0.27148767634775595,
+  "rho": -0.05,
+  "n_matches": 1134,
+  "n_extra": 0,
+  "fd_last": "2026-12-14",
+  "n_market_target": 1134,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "La Coruna",
+   "Malaga",
+   "Santander"
+  ]
+ },
+ "D1": {
+  "ok": false,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": false,
+    "detail": "9 missing: Schalke 04 v M'gladbach (2026-12-20); Bayern Munich v Werder Bremen (2026-12-18); Union Berlin v Hoffenheim (2026-12-20); Elversberg v Hamburg (2026-12-19); Mainz v FC Koln (2026-12-19); Augsburg v Paderborn (2026-12-19) ..."
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.224"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.071"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.774"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.077 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 3.46, actual 3.29 over 72 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.070617177812487,
+  "home_adv": 0.22412553850717085,
+  "rho": -0.05,
+  "n_matches": 901,
+  "n_extra": 0,
+  "fd_last": "2026-12-13",
+  "n_market_target": 901,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Elversberg",
+   "Paderborn",
+   "Schalke 04"
+  ]
+ },
+ "F1": {
+  "ok": true,
+  "checks": [
+   {
+    "check": "results complete for played matches (last 21 days)",
+    "ok": true,
+    "detail": "all played matches have results"
+   },
+   {
+    "check": "converged",
+    "ok": true,
+    "detail": "True"
+   },
+   {
+    "check": "home advantage 0 to 0.5",
+    "ok": true,
+    "detail": "0.193"
+   },
+   {
+    "check": "rho inside bounds",
+    "ok": true,
+    "detail": "-0.050"
+   },
+   {
+    "check": "goal-level factor 0.85 to 1.20",
+    "ok": true,
+    "detail": "1.014"
+   },
+   {
+    "check": "ratings magnitude below 1.5",
+    "ok": true,
+    "detail": "0.741"
+   },
+   {
+    "check": "every upcoming team rated",
+    "ok": true,
+    "detail": "all rated"
+   },
+   {
+    "check": "largest weekly change in team strength below 0.35",
+    "ok": true,
+    "detail": "0.076 over 24 teams"
+   },
+   {
+    "check": "recent goals: predicted within 0.6 of actual",
+    "ok": true,
+    "detail": "predicted 2.91, actual 2.93 over 72 matches (in-sample)"
+   }
+  ],
+  "postponed_but_played": [],
+  "level_factor": 1.0141429431611353,
+  "home_adv": 0.19294619565752824,
+  "rho": -0.05,
+  "n_matches": 900,
+  "n_extra": 0,
+  "fd_last": "2026-12-13",
+  "n_market_target": 900,
+  "n_extra_with_dk_price": 0,
+  "promoted": [
+   "Le Mans",
+   "Troyes"
+  ]
+ }
+}
