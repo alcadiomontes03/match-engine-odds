@@ -29,13 +29,6 @@
   "side": "2026-12-19T09:38:38+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "04006bf5491b1c28063fcc8f2dfeda90": {
-  "away": "Toulouse",
-  "commence": "2026-12-11T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Auxerre",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "071f9e0e91b0a046d4ea64ceb0634310": {
   "away": "Hull City",
   "commence": "2026-12-19T15:00:00Z",
@@ -181,13 +174,6 @@
   "late_final": true,
   "side": "2026-12-19T08:38:08+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "47bfe91f9fbf172b58a05ba2416f2f32": {
-  "away": "Sevilla",
-  "commence": "2026-12-11T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Elche CF",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "49b6a52e56428849ae93399bf72cae75": {
   "away": "Hamburger SV",
@@ -617,13 +603,6 @@
   "late": "2026-12-13T13:26:05+00:00",
   "late_final": true,
   "side": "2026-12-13T07:54:01+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
- "dd58d91fd38ea068041fc37be366c5eb": {
-  "away": "FC Schalke 04",
-  "commence": "2026-12-11T19:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Hamburger SV",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
  "df7807df6be2c01cc46b590122c1cd7c": {
