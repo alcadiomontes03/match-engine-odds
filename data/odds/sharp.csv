@@ -1970,3 +1970,15 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-26T12:09:49+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,2026-12-26T12:09:36Z,h2h,Manchester City,,2.04
 2026-12-26T12:09:49+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,2026-12-26T12:09:36Z,h2h,Newcastle United,,3.59
 2026-12-26T12:09:49+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,2026-12-26T12:09:36Z,h2h,Draw,,3.9
+2026-12-26T14:00:15+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T14:00:01Z,h2h,Bournemouth,,3.32
+2026-12-26T14:00:15+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T14:00:01Z,h2h,Tottenham Hotspur,,2.27
+2026-12-26T14:00:15+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T14:00:01Z,h2h,Draw,,3.54
+2026-12-26T14:00:15+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T14:00:01Z,h2h,Brentford,,1.72
+2026-12-26T14:00:15+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T14:00:01Z,h2h,Ipswich Town,,4.69
+2026-12-26T14:00:15+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T14:00:01Z,h2h,Draw,,4.2
+2026-12-26T14:00:15+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T14:00:01Z,h2h,Brighton and Hove Albion,,1.81
+2026-12-26T14:00:15+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T14:00:01Z,h2h,Fulham,,4.8
+2026-12-26T14:00:15+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T14:00:01Z,h2h,Draw,,3.78
+2026-12-26T14:00:15+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T14:00:01Z,h2h,Everton,,1.85
+2026-12-26T14:00:15+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T14:00:01Z,h2h,Sunderland,,4.79
+2026-12-26T14:00:15+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T14:00:01Z,h2h,Draw,,3.58
