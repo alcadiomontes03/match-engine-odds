@@ -1946,3 +1946,21 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-21T19:28:57+00:00,late,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-21T19:28:45Z,h2h,Athletic Bilbao,,1.84
 2026-12-21T19:28:57+00:00,late,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-21T19:28:45Z,h2h,Real Betis,,4.35
 2026-12-21T19:28:57+00:00,late,LaLiga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,pinnacle,2026-12-21T19:28:45Z,h2h,Draw,,3.93
+2026-12-26T10:09:04+00:00,late,PL,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,2026-12-26T10:08:45Z,h2h,Aston Villa,,2.17
+2026-12-26T10:09:04+00:00,late,PL,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,2026-12-26T10:08:45Z,h2h,Leeds United,,3.55
+2026-12-26T10:09:04+00:00,late,PL,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,3.53
+2026-12-26T10:09:04+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T10:08:45Z,h2h,Bournemouth,,3.26
+2026-12-26T10:09:04+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T10:08:45Z,h2h,Tottenham Hotspur,,2.3
+2026-12-26T10:09:04+00:00,late,PL,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,3.53
+2026-12-26T10:09:04+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T10:08:45Z,h2h,Brentford,,1.75
+2026-12-26T10:09:04+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T10:08:45Z,h2h,Ipswich Town,,4.58
+2026-12-26T10:09:04+00:00,late,PL,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,4.19
+2026-12-26T10:09:04+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T10:08:45Z,h2h,Brighton and Hove Albion,,1.85
+2026-12-26T10:09:04+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T10:08:45Z,h2h,Fulham,,4.51
+2026-12-26T10:09:04+00:00,late,PL,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,3.81
+2026-12-26T10:09:04+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T10:08:45Z,h2h,Everton,,1.96
+2026-12-26T10:09:04+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T10:08:45Z,h2h,Sunderland,,4.41
+2026-12-26T10:09:04+00:00,late,PL,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,3.46
+2026-12-26T10:09:04+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,2026-12-26T10:08:45Z,h2h,Hull City,,6.53
+2026-12-26T10:09:04+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,2026-12-26T10:08:45Z,h2h,Liverpool,,1.46
+2026-12-26T10:09:04+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,2026-12-26T10:08:45Z,h2h,Draw,,5.11
