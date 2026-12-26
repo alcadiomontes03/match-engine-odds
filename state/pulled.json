@@ -263,13 +263,6 @@
   "side": "2026-12-20T08:34:25+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "6531f078db2bf0b53d3ea3c067f0ea9d": {
-  "away": "Leeds United",
-  "commence": "2026-12-12T15:00:00Z",
-  "comp": "PL",
-  "home": "Liverpool",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "66284619d2539becc21eabc92bcfdc67": {
   "away": "Fulham",
   "commence": "2026-12-19T15:00:00Z",
@@ -331,13 +324,6 @@
   "late_final": true,
   "weekly": "2026-12-21T19:28:57+00:00"
  },
- "719efb642d4e7a8c77f8eb9bd37e0039": {
-  "away": "Newcastle United",
-  "commence": "2026-12-12T15:00:00Z",
-  "comp": "PL",
-  "home": "Ipswich Town",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "757d17128db67ba3b3eb351149229ff8": {
   "away": "Real Betis",
   "commence": "2026-12-21T20:00:00Z",
@@ -346,13 +332,6 @@
   "late": "2026-12-21T19:28:57+00:00",
   "late_final": true,
   "weekly": "2026-12-21T19:28:57+00:00"
- },
- "801891db3ea7475f18fd0a6454759397": {
-  "away": "Brentford",
-  "commence": "2026-12-12T15:00:00Z",
-  "comp": "PL",
-  "home": "Fulham",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "8355d2b362515c39c6512b7ae68a9ee1": {
   "away": "Paris FC",
