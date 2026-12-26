@@ -48,13 +48,6 @@
   "late_final": true,
   "weekly": "2026-12-21T19:28:57+00:00"
  },
- "0ee7d2de961840b4b4d87dbb1ba3655f": {
-  "away": "Eintracht Frankfurt",
-  "commence": "2026-12-12T17:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Borussia Monchengladbach",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "142ab5c4e101ef1b5f5213d6d686ef2e": {
   "away": "Bayer Leverkusen",
   "commence": "2026-12-13T18:30:00Z",
@@ -309,13 +302,6 @@
   "side": "2026-12-13T07:54:01+00:00",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
- "6f104e29ae14ebba34d3b1059afbb51b": {
-  "away": "Chelsea",
-  "commence": "2026-12-12T17:30:00Z",
-  "comp": "PL",
-  "home": "Manchester City",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "7064340b123ba9c9621fc6e531258efa": {
   "away": "Sunderland",
   "commence": "2026-12-26T15:00:00Z",
@@ -438,13 +424,6 @@
   "weekly:LaLiga": "2026-W52",
   "weekly:Ligue1": "2026-W52",
   "weekly:PL": "2026-W52"
- },
- "a0779dbc294bff027431b9ab20c1ef45": {
-  "away": "Barcelona",
-  "commence": "2026-12-12T17:30:00Z",
-  "comp": "LaLiga",
-  "home": "M\u00e1laga",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "a8e014bd2e0d084e5f8aacd32f7e046f": {
   "away": "Troyes",
