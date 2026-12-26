@@ -153,13 +153,6 @@
   "side": "2026-12-12T18:58:27+00:00",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
- "3baadc83020fffc88db62884a1069b73": {
-  "away": "RB Leipzig",
-  "commence": "2026-12-12T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "1. FC K\u00f6ln",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "3e1b08cd98612c721defb58a375b1920": {
   "away": "Espanyol",
   "commence": "2026-12-19T15:15:00Z",
@@ -368,13 +361,6 @@
   "home": "Paris Saint Germain",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
- "86f732609723b7b8d7aceda97a57073f": {
-  "away": "Union Berlin",
-  "commence": "2026-12-12T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "VfB Stuttgart",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "89ba6600a4435ce9f3105249d817181f": {
   "away": "SC Paderborn",
   "commence": "2026-12-19T14:30:00Z",
@@ -572,20 +558,6 @@
   "late_final": true,
   "side": "2026-12-20T06:03:48+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "d8cb57580af2597eaa8fff65dce6c22f": {
-  "away": "Augsburg",
-  "commence": "2026-12-12T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "Borussia Dortmund",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
- "d99f5a9ff1888d50bbdd89c9f4ea22b2": {
-  "away": "Elversberg",
-  "commence": "2026-12-12T14:30:00Z",
-  "comp": "Bundesliga",
-  "home": "SC Paderborn",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "db66ca98c55cc867b1bec7b9522dd070": {
   "away": "Marseille",
