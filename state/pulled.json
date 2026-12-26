@@ -136,16 +136,6 @@
   "weekly": "2026-12-21T19:28:57+00:00"
  },
  "378d4432ce400c83859123281c1189de": {},
- "3a0779ac46ba3e73bb7dda80861e555d": {
-  "away": "Le Mans FC",
-  "commence": "2026-12-12T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Le Havre",
-  "late": "2026-12-12T18:58:27+00:00",
-  "late_final": true,
-  "side": "2026-12-12T18:58:27+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "3e1b08cd98612c721defb58a375b1920": {
   "away": "Espanyol",
   "commence": "2026-12-19T15:15:00Z",
@@ -197,16 +187,6 @@
   "late_final": true,
   "side": "2026-12-20T06:03:48+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "52a005e23716872fc40b6471bdfcc80f": {
-  "away": "Real Racing Club de Santander",
-  "commence": "2026-12-12T20:00:00Z",
-  "comp": "LaLiga",
-  "home": "Real Betis",
-  "late": "2026-12-12T18:58:27+00:00",
-  "late_final": true,
-  "side": "2026-12-12T18:58:27+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "547d4be26857a5298eebdcb3e90b2ffa": {
   "away": "Manchester United",
@@ -340,16 +320,6 @@
   "side": "2026-12-19T08:38:08+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "937d5d2a271843f9e36240ad5adde19d": {
-  "away": "Strasbourg",
-  "commence": "2026-12-12T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Angers",
-  "late": "2026-12-12T18:58:27+00:00",
-  "late_final": true,
-  "side": "2026-12-12T18:58:27+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "9718f9ea901236855faf57f77a0bd5b3": {},
  "97932228df42d4a81f22f3863058756c": {
   "away": "Borussia Dortmund",
@@ -425,16 +395,6 @@
   "weekly:Ligue1": "2026-W52",
   "weekly:PL": "2026-W52"
  },
- "a8e014bd2e0d084e5f8aacd32f7e046f": {
-  "away": "Troyes",
-  "commence": "2026-12-12T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Brest",
-  "late": "2026-12-12T18:58:27+00:00",
-  "late_final": true,
-  "side": "2026-12-12T18:58:27+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "a9308d139486c3c9767c76add61aada4": {
   "away": "Brentford",
   "commence": "2026-12-26T15:00:00Z",
@@ -473,16 +433,6 @@
   "late_final": true,
   "side": "2026-12-20T09:34:40+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "bec1ad503aced23244a12656112a1292": {
-  "away": "RC Lens",
-  "commence": "2026-12-12T19:45:00Z",
-  "comp": "Ligue1",
-  "home": "Nice",
-  "late": "2026-12-12T18:58:27+00:00",
-  "late_final": true,
-  "side": "2026-12-12T18:58:27+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "c12d606772a0fb6a8391f1fb99b89f91": {
   "away": "Real Sociedad",
