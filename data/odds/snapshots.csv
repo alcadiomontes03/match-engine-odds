@@ -9571,3 +9571,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-26T16:31:25+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,draftkings,2026-12-26T16:31:19Z,h2h,Hull City,,5.25
 2026-12-26T16:31:25+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,draftkings,2026-12-26T16:31:19Z,h2h,Liverpool,,1.59
 2026-12-26T16:31:25+00:00,late,PL,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,draftkings,2026-12-26T16:31:19Z,h2h,Draw,,4.3
+2026-12-26T19:02:00+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,draftkings,2026-12-26T19:01:28Z,h2h,Manchester City,,1.95
+2026-12-26T19:02:00+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,draftkings,2026-12-26T19:01:28Z,h2h,Newcastle United,,3.8
+2026-12-26T19:02:00+00:00,late,PL,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,draftkings,2026-12-26T19:01:28Z,h2h,Draw,,3.75
