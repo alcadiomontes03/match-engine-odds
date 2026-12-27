@@ -88,16 +88,6 @@
   "side": "2026-12-20T05:33:24+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "2c8e89da011b4cea07b855999e1af51d": {
-  "away": "Bournemouth",
-  "commence": "2026-12-13T14:00:00Z",
-  "comp": "PL",
-  "home": "Arsenal",
-  "late": "2026-12-13T12:55:54+00:00",
-  "late_final": true,
-  "side": "2026-12-13T07:54:01+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "2e239394231e332cde58e71075761dab": {
   "away": "TSG Hoffenheim",
   "commence": "2026-12-20T16:30:00Z",
@@ -107,26 +97,6 @@
   "late_final": true,
   "side": "2026-12-20T08:34:25+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
- },
- "3403ebd7d24ba00a0205b0cca08611cf": {
-  "away": "Lille",
-  "commence": "2026-12-13T14:00:00Z",
-  "comp": "Ligue1",
-  "home": "Lorient",
-  "late": "2026-12-13T12:55:54+00:00",
-  "late_final": true,
-  "side": "2026-12-13T07:54:01+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
- "34d1c7380c6c304f12e434c3c87e430f": {
-  "away": "Nottingham Forest",
-  "commence": "2026-12-13T14:00:00Z",
-  "comp": "PL",
-  "home": "Sunderland",
-  "late": "2026-12-13T12:55:54+00:00",
-  "late_final": true,
-  "side": "2026-12-13T07:54:01+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
  },
  "35e5fdddd98872b3c4efe4a58ce46563": {
   "away": "Chelsea",
@@ -159,16 +129,6 @@
   "weekly": "2026-12-15T08:21:08+00:00"
  },
  "4c2262eccc903b9b1792325d09451c0a": {},
- "4ca33aecfb8b326b3972b8d72f3ee179": {
-  "away": "Everton",
-  "commence": "2026-12-13T14:00:00Z",
-  "comp": "PL",
-  "home": "Brighton and Hove Albion",
-  "late": "2026-12-13T12:55:54+00:00",
-  "late_final": true,
-  "side": "2026-12-13T07:54:01+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "4e063d889e9d5d8bc623315204500961": {
   "away": "Real Racing Club de Santander",
   "clv": "2026-12-19T11:59:08+00:00",
