@@ -170,16 +170,6 @@
   "late_final": true,
   "weekly": "2026-12-21T19:28:57+00:00"
  },
- "5f1e91629baa58dae637cf7083427401": {
-  "away": "Bayern Munich",
-  "commence": "2026-12-13T16:30:00Z",
-  "comp": "Bundesliga",
-  "home": "TSG Hoffenheim",
-  "late": "2026-12-13T15:27:03+00:00",
-  "late_final": true,
-  "side": "2026-12-13T08:34:37+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
  "62a071dd8ec7c330800083b0cec9f74c": {
   "away": "Manchester United",
   "commence": "2026-12-20T16:30:00Z",
@@ -407,16 +397,6 @@
   "late": "2026-12-13T18:47:53+00:00",
   "late_final": true,
   "side": "2026-12-13T11:45:25+00:00",
-  "weekly": "2026-12-07T15:59:40+00:00"
- },
- "df7807df6be2c01cc46b590122c1cd7c": {
-  "away": "Aston Villa",
-  "commence": "2026-12-13T16:30:00Z",
-  "comp": "PL",
-  "home": "Coventry City",
-  "late": "2026-12-13T15:27:03+00:00",
-  "late_final": true,
-  "side": "2026-12-13T08:34:37+00:00",
   "weekly": "2026-12-07T15:59:40+00:00"
  },
  "e2a2fa09d2bd02cdc67c863c701b4d39": {
