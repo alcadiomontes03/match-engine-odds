@@ -2135,3 +2135,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2026-12-29T18:33:49+00:00,late,PL,11f8dde7b5944d106be79aee8c88f4db,2026-12-29T19:30:00Z,Hull City,Leeds United,pinnacle,2026-12-29T18:33:43Z,h2h,Hull City,,5.18
 2026-12-29T18:33:49+00:00,late,PL,11f8dde7b5944d106be79aee8c88f4db,2026-12-29T19:30:00Z,Hull City,Leeds United,pinnacle,2026-12-29T18:33:43Z,h2h,Leeds United,,1.81
 2026-12-29T18:33:49+00:00,late,PL,11f8dde7b5944d106be79aee8c88f4db,2026-12-29T19:30:00Z,Hull City,Leeds United,pinnacle,2026-12-29T18:33:43Z,h2h,Draw,,3.56
+2026-12-29T19:14:01+00:00,late,PL,bcbe960e6a5b39536305f784e72be6c9,2026-12-29T20:15:00Z,Everton,Manchester City,pinnacle,2026-12-29T19:13:56Z,h2h,Everton,,5.8
+2026-12-29T19:14:01+00:00,late,PL,bcbe960e6a5b39536305f784e72be6c9,2026-12-29T20:15:00Z,Everton,Manchester City,pinnacle,2026-12-29T19:13:56Z,h2h,Manchester City,,1.61
+2026-12-29T19:14:01+00:00,late,PL,bcbe960e6a5b39536305f784e72be6c9,2026-12-29T20:15:00Z,Everton,Manchester City,pinnacle,2026-12-29T19:13:56Z,h2h,Draw,,4.3
