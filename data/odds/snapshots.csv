@@ -9781,3 +9781,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-01T15:39:19+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,,alternate_totals,Under,3.5,1.25
 2027-01-01T15:39:19+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,,alternate_totals,Under,4.5,1.07
 2027-01-01T15:39:19+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,,alternate_totals,Under,5.5,1.01
+2027-01-01T17:09:48+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T17:09:31Z,h2h,Everton,,4.6
+2027-01-01T17:09:48+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T17:09:31Z,h2h,Leeds United,,1.83
+2027-01-01T17:09:48+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T17:09:31Z,h2h,Draw,,3.5
