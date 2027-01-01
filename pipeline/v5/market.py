@@ -24,6 +24,29 @@ MAXG = 10
 RHO_MKT = -0.05          # fixed low-score correction used when inverting market prices
 _I, _J = np.indices((MAXG + 1, MAXG + 1))
 
+# v9.1 (2026-12-31): BTTS calibration for the market-anchored grid. Fitted to DraftKings 1X2 + main total, the
+# grid priced BTTS No 1.7 points above DraftKings' own BTTS price on every non-anchor line (214 lines, 95%
+# +1.5 to +1.8), and every rule S1 pick came from that lean. A constant logit shift on P(BTTS Yes), fitted on
+# Oct-Nov only (121 lines), took the December lean from +1.64 to -0.06 points and December BTTS log loss from
+# 0.64839 to 0.64420 (DraftKings 0.64811). Per-league fits 0.063-0.074. Totals and spreads are unchanged.
+BTTS_LOGIT_SHIFT = 0.0713
+
+
+def _logit(p):
+    p = min(max(float(p), 1e-9), 1 - 1e-9)
+    return float(np.log(p / (1 - p)))
+
+
+def btts_yes(G, calibrated: bool = True) -> float:
+    """P(both teams score) from a goals grid; calibrated (v9.1) unless calibrated=False."""
+    raw = float(G[1:, 1:].sum())
+    return 1 / (1 + np.exp(-(_logit(raw) + BTTS_LOGIT_SHIFT))) if calibrated else raw
+
+
+def btts_raw_target(p_yes: float) -> float:
+    """Inverse of the calibration: the raw grid BTTS a fit must hit so the calibrated value equals p_yes."""
+    return 1 / (1 + np.exp(-(_logit(p_yes) - BTTS_LOGIT_SHIFT)))
+
 
 # ---------------------------------------------------------------- de-vig
 def shin(odds) -> np.ndarray:
@@ -122,7 +145,7 @@ def price_derivatives(lam: float, mu: float, rho: float = RHO_MKT,
     out = grid_probs(G)
     out["totals"] = {str(L): {"over": float(G[t > L].sum()), "under": float(G[t < L].sum())} for L in totals}
     out["spreads"] = {str(h): float(G[d + h > 0].sum()) for h in spreads}   # P(home covers h)
-    out["btts"] = float(G[1:, 1:].sum())
+    out["btts"] = btts_yes(G)
     out["lam_home"], out["lam_away"] = lam, mu
     return out
 
@@ -192,5 +215,5 @@ def ev_total(G, line: float, odds: float, over: bool = True) -> float:
 
 
 def ev_btts(G, odds: float, yes: bool = True) -> float:
-    p = float(G[1:, 1:].sum())
+    p = btts_yes(G)
     return (p if yes else 1 - p) * odds - 1

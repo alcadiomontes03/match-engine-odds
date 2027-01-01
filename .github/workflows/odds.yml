@@ -44,8 +44,16 @@ jobs:
           # totals there for these leagues, yet each was billed. BTTS, totals and spreads come per match
           # from the event endpoint at the first late pull (see capture_odds.py event_markets()).
           ODDS_MARKETS: "h2h"
-          ODDS_BTTS: "true"
-          BTTS_RESERVE: "100"
+          # 2026-12-31 (docs/prereg-amendment-2026-12-31.md): side-market credits moved to moneyline snapshots.
+          # Per match, only DraftKings' alternate totals are still pulled (1 credit), so the dashboard's grid stays
+          # anchored to the main total. BTTS and alternate spreads stop (rule S1 is closed). The moneyline
+          # (DraftKings + Pinnacle, 1 credit per bulk call) is now pulled in three windows before kickoff.
+          ODDS_BTTS: "false"
+          EVENT_MARKETS_FULL: "alternate_totals"
+          EVENT_MARKETS_CORE: "alternate_totals"
+          BTTS_RESERVE: "60"
+          CORE_RESERVE: "61"
+          LATE_CHECKPOINTS: "480,180,65"
           INCLUDE_CUPS: ${{ vars.INCLUDE_CUPS || 'false' }}
           ODDS_TEAM_FILTER: ${{ vars.ODDS_TEAM_FILTER || '' }}
         # 2026-11-01: GitHub's cron fires every 3-7 hours instead of every 15 min, so most matches got one
@@ -62,9 +70,8 @@ jobs:
             if ! git diff --quiet -- data/odds/snapshots.csv; then
               [ -z "$deps" ] && pip install -q numpy scipy pandas && deps=1
               python pipeline/v5/paper_picks.py
-              # 2026-11-09: rule S1 (docs/prereg-forward-2026-11.md), one decision row per match into
-              # data/picks/s1.csv right after its side pull; committed with the odds below.
-              python pipeline/picks/s1.py || echo "WARN S1 failed"
+              # Rule S1 (docs/prereg-forward-2026-11.md) closed 2026-12-31 by docs/prereg-amendment-2026-12-31.md:
+              # BTTS and alternate spreads are no longer pulled, so it no longer runs. Its file stays as recorded.
             fi
             mkdir -p data state
             git add -A data state

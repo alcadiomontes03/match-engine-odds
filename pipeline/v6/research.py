@@ -36,7 +36,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from v5 import market as M  # noqa: E402
 
 OUT = ROOT / "data" / "research"
-CODE_VERSION = "research-6 (2026-12-31)"
+CODE_VERSION = "research-7 (2026-12-31, v9.1 BTTS)"
 COVERAGE_START = "2026-10-09"   # first week the dashboard tracked all four leagues
 V61_START = "2026-10-12T04:00:00Z"   # auto-picks logged after this use the v6.1 best-pick rule
 LINE_COLS = ["key", "fixture_id", "league", "kickoff", "home", "away", "market", "line", "sel_a", "sel_b",
@@ -126,7 +126,7 @@ def anchored_fit(od: dict, pred: dict | None):
     if anchor == "total":
         gaps.append(M.p_over_line(G, line) - main[1])
     elif anchor == "btts":
-        gaps.append(float(G[1:, 1:].sum()) - pB)
+        gaps.append(M.btts_yes(G) - pB)
     return {"G": G, "anchor": anchor, "line": line, "lam": float(lam), "mu": float(mu),
             "rho": float(_eff_rho(lam, mu)), "resid": float(max(abs(g) for g in gaps))}
 
@@ -144,7 +144,7 @@ def _lambdas_btts(pH, pD, pA, pB, prior):
         lam, mu = np.exp(x)
         G = M.grid(lam, mu)
         p = M.grid_probs(G)
-        return np.array([p["H"] - pH, p["D"] - pD, p["A"] - pA, 2.0 * (float(G[1:, 1:].sum()) - pB)])
+        return np.array([p["H"] - pH, p["D"] - pD, p["A"] - pA, 2.0 * (M.btts_yes(G) - pB)])
     sup = np.log(max(pH, 1e-3) / max(pA, 1e-3)) * 0.6
     x0 = np.array([np.log(1.35) + sup / 2, np.log(1.35) - sup / 2])
     r = least_squares(resid, x0, bounds=([np.log(0.05)] * 2, [np.log(6.0)] * 2))
@@ -157,7 +157,7 @@ _I, _J = np.indices((M.MAXG + 1, M.MAXG + 1))
 def p_side_a(G, market: str, line):
     """Model probability of selection A (over / home covers / yes), pushes excluded. None for quarter lines."""
     if market == "btts":
-        return float(G[1:, 1:].sum())
+        return M.btts_yes(G)   # v9.1 calibrated
     L = float(line)
     if not _is_half_or_whole(L):
         return None
@@ -473,7 +473,11 @@ def lean_section(g: pd.DataFrame) -> list[str]:
                 "side more chance than DraftKings does. 95% intervals resample whole matches.", "",
                 "| Market | Lines | Model | DraftKings | Happened | Model − DK | 95% | Happened − DK | 95% |",
                 "|---|---|---|---|---|---|---|---|---|"]
-        for mk, t in s.groupby("market"):
+        s = s.assign(era=np.where(s.code_version.astype(str).str.startswith(("research-1", "research-2", "research-3",
+                                                                          "research-4", "research-5", "research-6")),
+                                  "before v9.1", "v9.1 on"))
+        for (mk, era), t in s.groupby(["market", "era"]):
+            mk = f"{mk} ({era})"
             m_low = 1 - t.model_p_a.astype(float).values
             k_low = 1 - t.dk_shin_a.astype(float).values
             y_low = 1 - t.y.values

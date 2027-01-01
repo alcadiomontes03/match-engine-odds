@@ -100,6 +100,10 @@ WEEKLY_WINDOW_MIN = 7 * 24 * 60  # the weekly pull covers the next 7 days
 # now happens in any run within 8h of kickoff; the team-news refresh is unchanged.
 LATE_MAX_MIN = int(os.environ.get("LATE_MAX_MIN", "480"))
 TEAM_NEWS_MIN = 65               # one refresh once inside this window
+# 2026-12-31 (docs/prereg-amendment-2026-12-31.md): side-market credits moved to moneyline snapshots. DraftKings +
+# Pinnacle h2h is pulled once inside each of these windows (minutes before kickoff). Each bulk call bills 1 credit.
+LATE_CHECKPOINTS = sorted({int(x) for x in (os.environ.get("LATE_CHECKPOINTS") or f"{LATE_MAX_MIN},{TEAM_NEWS_MIN}").split(",")
+                           if x.strip()} | {TEAM_NEWS_MIN}, reverse=True)
 LATE_MIN_MIN = 5
 # Optional per-league team filter, JSON: {"LaLiga": ["Real Madrid", "Sevilla"]}.
 # A match is kept if EITHER side matches a listed name (accent/case-insensitive
@@ -246,9 +250,16 @@ def due_weekly(events, now):
     return [ev for ev in events if LATE_MIN_MIN < minutes_to(ev["commence_time"], now) <= WEEKLY_WINDOW_MIN]
 
 
+def _checkpoint(m):
+    """The smallest LATE_CHECKPOINTS window (minutes before kickoff) that m is inside, or None."""
+    inside = [c for c in LATE_CHECKPOINTS if m <= c]
+    return min(inside) if inside else None
+
+
 def due_late(events, state, now):
-    """At most two late pulls per match: the first run inside 3h of kickoff,
-    and one refresh inside the team-news window if the first came earlier."""
+    """One moneyline pull per checkpoint window per match (2026-12-31: 480, 180 and 65 minutes before
+    kickoff; before that it was the first run inside LATE_MAX_MIN plus one team-news refresh). A run that
+    lands inside a smaller window pulls once for it, so a late run never pulls twice for windows it skipped."""
     out = []
     for ev in events:
         m = minutes_to(ev["commence_time"], now)
@@ -257,7 +268,11 @@ def due_late(events, state, now):
         k = state.get(ev["id"], {})
         if k.get("late_final"):
             continue
-        if not k.get("late") or m <= TEAM_NEWS_MIN:
+        cp = _checkpoint(m)
+        if cp is None:
+            continue
+        done = k.get("late_cp") or ([LATE_MAX_MIN] if k.get("late") else [])
+        if cp not in done and not any(d <= cp for d in done):
             out.append(ev)
     return out
 
@@ -298,8 +313,13 @@ def pull(sport, label, evs, kind, state, now, remaining):
         s = state.setdefault(e["id"], {"commence": e["commence_time"], "comp": label,
                                        "home": e["home_team"], "away": e["away_team"]})
         s[kind] = now.isoformat(timespec="seconds")
-        if kind == "late" and minutes_to(e["commence_time"], now) <= TEAM_NEWS_MIN:
-            s["late_final"] = True
+        if kind == "late":
+            m = minutes_to(e["commence_time"], now)
+            cp = _checkpoint(m)
+            if cp is not None:
+                s["late_cp"] = sorted(set(s.get("late_cp") or []) | {cp}, reverse=True)
+            if m <= TEAM_NEWS_MIN:
+                s["late_final"] = True
     log_quota(hdr, f"{label} {kind} x{len(evs)}")
     print(f"PULLED {label} {kind}: {len(evs)} matches, {len(body)} returned, "
           f"cost {hdr.get('x-requests-last')}, left {hdr.get('x-requests-remaining')}")

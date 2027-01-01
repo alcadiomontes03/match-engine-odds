@@ -24,3 +24,11 @@ def test_parlay_multiplies_independent_legs_and_breakeven_solves_zero():
     assert math.isclose(r["odds"], 1.9 ** 3) and math.isclose(r["p"], 0.125)
     be = boosted_ev([1.9, 1.9, 1.9], [0.5, 0.5, 0.5], r["breakeven_boost"])
     assert abs(be["ev_boosted"]) < 1e-9
+
+
+def test_btts_calibration_shifts_yes_up_and_inverts():
+    from pipeline.v5 import market as M
+    G = M.grid(1.4, 1.1)
+    raw, cal = M.btts_yes(G, calibrated=False), M.btts_yes(G)
+    assert cal > raw and abs(cal - raw) < 0.03          # small shift toward Yes (BTTS No was over-priced)
+    assert abs(M.btts_raw_target(cal) - raw) < 1e-9     # the anchor inversion undoes it exactly
