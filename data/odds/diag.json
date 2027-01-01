@@ -1,6 +1,6 @@
 {
- "utc": "2026-11-16T00:39:14+00:00",
- "week_key": "2026-W46",
+ "utc": "2027-01-01T00:44:08+00:00",
+ "week_key": "2026-W53",
  "team_filter_set": false,
  "team_filter_leagues": [],
  "markets": "h2h,spreads,totals",
@@ -9,62 +9,62 @@
   "PL": {
    "events_returned": 20,
    "after_team_filter": 20,
-   "due_weekly_now": 9,
+   "due_weekly_now": 20,
    "due_late_now": 0,
-   "weekly_done_mark": "2026-W46",
+   "weekly_done_mark": "2026-W53",
    "next_kickoffs": [
-    "2026-11-21T12:30:00Z",
-    "2026-11-21T15:00:00Z",
-    "2026-11-21T15:00:00Z",
-    "2026-11-21T15:00:00Z",
-    "2026-11-21T15:00:00Z"
+    "2027-01-01T20:00:00Z",
+    "2027-01-02T12:30:00Z",
+    "2027-01-02T15:00:00Z",
+    "2027-01-02T15:00:00Z",
+    "2027-01-02T15:00:00Z"
    ],
-   "credits_remaining_header": "265"
+   "credits_remaining_header": "500"
   },
   "LaLiga": {
    "events_returned": 20,
    "after_team_filter": 20,
-   "due_weekly_now": 9,
+   "due_weekly_now": 10,
    "due_late_now": 0,
-   "weekly_done_mark": "2026-W46",
+   "weekly_done_mark": "2026-W53",
    "next_kickoffs": [
-    "2026-11-20T20:00:00Z",
-    "2026-11-21T13:00:00Z",
-    "2026-11-21T15:15:00Z",
-    "2026-11-21T17:30:00Z",
-    "2026-11-21T20:00:00Z"
+    "2027-01-02T13:00:00Z",
+    "2027-01-02T15:15:00Z",
+    "2027-01-02T17:30:00Z",
+    "2027-01-02T20:00:00Z",
+    "2027-01-03T13:00:00Z"
    ],
-   "credits_remaining_header": "265"
+   "credits_remaining_header": "500"
   },
   "Bundesliga": {
    "events_returned": 18,
    "after_team_filter": 18,
-   "due_weekly_now": 9,
+   "due_weekly_now": 0,
    "due_late_now": 0,
-   "weekly_done_mark": "2026-W46",
+   "weekly_done_mark": "2026-W53",
    "next_kickoffs": [
-    "2026-11-20T19:30:00Z",
-    "2026-11-21T14:30:00Z",
-    "2026-11-21T14:30:00Z",
-    "2026-11-21T14:30:00Z",
-    "2026-11-21T14:30:00Z"
+    "2027-01-08T19:30:00Z",
+    "2027-01-09T14:30:00Z",
+    "2027-01-09T14:30:00Z",
+    "2027-01-09T14:30:00Z",
+    "2027-01-09T14:30:00Z"
    ],
-   "credits_remaining_header": "265"
+   "credits_remaining_header": "500"
   },
   "Ligue1": {
    "events_returned": 18,
    "after_team_filter": 18,
    "due_weekly_now": 9,
    "due_late_now": 0,
-   "weekly_done_mark": "2026-W46",
+   "weekly_done_mark": "2026-W53",
    "next_kickoffs": [
-    "2026-11-20T19:45:00Z",
-    "2026-11-21T16:15:00Z",
-    "2026-11-21T19:45:00Z",
-    "2026-11-21T19:45:00Z",
-    "2026-11-21T19:45:00Z"
+    "2027-01-02T16:00:00Z",
+    "2027-01-02T20:00:00Z",
+    "2027-01-02T20:00:00Z",
+    "2027-01-02T20:00:00Z",
+    "2027-01-02T20:00:00Z"
    ],
-   "credits_remaining_header": "265"
+   "credits_remaining_header": "500"
   }
  }
 }
