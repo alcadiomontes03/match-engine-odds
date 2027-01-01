@@ -36,7 +36,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from v5 import market as M  # noqa: E402
 
 OUT = ROOT / "data" / "research"
-CODE_VERSION = "research-5 (2026-11-09)"
+CODE_VERSION = "research-6 (2026-12-31)"
 COVERAGE_START = "2026-10-09"   # first week the dashboard tracked all four leagues
 V61_START = "2026-10-12T04:00:00Z"   # auto-picks logged after this use the v6.1 best-pick rule
 LINE_COLS = ["key", "fixture_id", "league", "kickoff", "home", "away", "market", "line", "sel_a", "sel_b",
@@ -453,6 +453,47 @@ def price_picks(P: pd.DataFrame, L: pd.DataFrame) -> pd.DataFrame:
     return q
 
 
+def lean_section(g: pd.DataFrame) -> list[str]:
+    """research-6 (2026-12-31), exploratory. Two checks on the Test 1 lines (same rows, nothing new recorded):
+
+    1. Lean: on BTTS and totals, the low-scoring side (BTTS No, Under) as the model prices it, as DraftKings
+       prices it, and how often it happened. Every rule S1 pick through Dec 2026 was a low-scoring side at
+       about 3.0, where the model sat ~5 points above DraftKings; this table shows whether that lean is a
+       model habit or a real gap, week by week.
+    2. Blend: log loss of w*model + (1-w)*DraftKings for a few w, and the improvement of the best w over
+       DraftKings alone. If the best improvement is ~0, the model carries no information DraftKings lacks
+       on these lines, so any 'edge' a pick rule finds there is mostly the model's own error."""
+    out: list[str] = []
+    if g is None or not len(g):
+        return out
+    s = g[g.market.isin(["btts", "total"])]
+    if len(s):
+        out += ["", "## Exploratory: which way the model leans on scoring", "",
+                "Low-scoring side (BTTS No, Under) on the Test 1 lines. Positive lean = the model gives the low-scoring "
+                "side more chance than DraftKings does. 95% intervals resample whole matches.", "",
+                "| Market | Lines | Model | DraftKings | Happened | Model − DK | 95% | Happened − DK | 95% |",
+                "|---|---|---|---|---|---|---|---|---|"]
+        for mk, t in s.groupby("market"):
+            m_low = 1 - t.model_p_a.astype(float).values
+            k_low = 1 - t.dk_shin_a.astype(float).values
+            y_low = 1 - t.y.values
+            e1, lo1, hi1 = cluster_boot(m_low - k_low, t.fixture_id.values)
+            e2, lo2, hi2 = cluster_boot(y_low - k_low, t.fixture_id.values)
+            out.append(f"| {mk} | {len(t)} | {m_low.mean():.3f} | {k_low.mean():.3f} | {y_low.mean():.3f} | "
+                       f"{e1:+.3f} | {_ci(lo1, hi1, '+.3f')} | {e2:+.3f} | {_ci(lo2, hi2, '+.3f')} |")
+    pm, pk, y = g.model_p_a.astype(float).values, g.dk_shin_a.astype(float).values, g.y.values
+    base = float(_ll(pk, y).mean())
+    rows = [(w, float(_ll(w * pm + (1 - w) * pk, y).mean())) for w in (0.0, 0.1, 0.25, 0.5, 0.75, 1.0)]
+    best_w, best = min(rows, key=lambda r: r[1])
+    out += ["", "## Exploratory: how much of the model a blend wants", "",
+            "| Model weight w | " + " | ".join(f"{w:g}" for w, _ in rows) + " |",
+            "|---|" + "---|" * len(rows),
+            "| Log loss | " + " | ".join(f"{v:.5f}" for _, v in rows) + " |", "",
+            f"Best w = {best_w:g}, {base - best:+.5f} log loss better than DraftKings alone on {len(g)} lines. "
+            "Anything under about 0.001 means the model adds no usable information on these lines."]
+    return out
+
+
 def report(today: str, record_result: dict | None = None) -> str:
     L = _read_csv(OUT / "lines.csv", LINE_COLS)
     P = _read_csv(OUT / "picks.csv", PICK_COLS)
@@ -480,16 +521,17 @@ def report(today: str, record_result: dict | None = None) -> str:
         d["y"] = d.outcome_a.astype(int)
         no_new_test1 = record_result is not None and not record_result.get("test1_lines_added", 0)
         out += ["## Test 1 (primary): model vs DraftKings on every line", ""]
+        # research-6 (2026-12-31): the cumulative result is always shown. Before, a run that appended no
+        # eligible lines (e.g. a late-month week with no side pulls) hid the whole table, which made the
+        # primary test look stalled at 289 lines when the sample had grown past 1,600.
         if no_new_test1:
-            out.append("**NO NEW EVIDENCE:** no eligible lines were added this run. The cumulative result is unchanged "
-                       "and is omitted here; see the prior report for the last estimate.")
-        else:
-            out += ["Mean log-loss difference, model minus DraftKings' own de-vigged (Shin) price, on every scored line. "
-                    "Negative means the model priced the line better. Lines used to fit the model are excluded.", "",
-                    "| Market | League | Lines | Matches | Model − DK (log loss) | 95% interval |", "|---|---|---|---|---|---|"]
+            out += ["**NO NEW EVIDENCE:** no eligible lines were added this run, so the cumulative result below is the "
+                    "same as the prior report's.", ""]
+        out += ["Mean log-loss difference, model minus DraftKings' own de-vigged (Shin) price, on every scored line. "
+                "Negative means the model priced the line better. Lines used to fit the model are excluded.", "",
+                "| Market | League | Lines | Matches | Model − DK (log loss) | 95% interval |", "|---|---|---|---|---|---|"]
         g = d[(d.used_in_fit != "1") & (d.model_p_a != "") & (d.market != "corners")]
-        if no_new_test1:
-            g = g.iloc[0:0]
+        primary = None
         for (mk, lg), s in [(("ALL", "ALL"), g)] + list(g.groupby(["market", "league"])) + \
                 [((m, "ALL"), s) for m, s in g.groupby("market")]:
             if not len(s):
@@ -514,6 +556,7 @@ def report(today: str, record_result: dict | None = None) -> str:
             e, lo, hi = cluster_boot(diff, r.fixture_id.values)
             out += ["", f"Exploratory: the Dixon-Coles ratings (not market-anchored) vs DraftKings on the same kind of lines: "
                         f"{e:+.4f} on {len(r)} lines (95% {_ci(lo, hi)})."]
+        out += lean_section(g)
         c = d[(d.market == "corners") & (d.corners_p_a != "")]
         out += ["", "## Test 2 (primary): corners model vs DraftKings' corners price", ""]
         if len(c):

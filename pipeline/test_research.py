@@ -50,7 +50,7 @@ def test_rows_rebuild_from_fit_columns(tmp_path, side, anchor):
     assert rows and {r["fit_anchor"] for r in rows} == {anchor}
     checked = 0
     for r in rows:
-        assert r["code_version"] == R.CODE_VERSION and R.CODE_VERSION.startswith("research-5")
+        assert r["code_version"] == R.CODE_VERSION and int(R.CODE_VERSION.split("-")[1].split()[0]) >= 5  # fit columns exist from research-5 on
         assert 0.05 <= r["fit_lam"] <= 6 and 0.05 <= r["fit_mu"] <= 6
         assert r["fit_rho"] == pytest.approx(M.RHO_MKT)
         assert 0 <= r["fit_resid"] < 0.02
