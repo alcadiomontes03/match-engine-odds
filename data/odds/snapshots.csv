@@ -10095,3 +10095,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-02T14:00:32+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T14:00:26Z,h2h,Hull City,,4.5
 2027-01-02T14:00:32+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T14:00:26Z,h2h,Sunderland,,1.95
 2027-01-02T14:00:32+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T14:00:26Z,h2h,Draw,,3.2
+2027-01-02T14:10:40+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T14:09:04Z,h2h,Levante,,2.7
+2027-01-02T14:10:40+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T14:09:04Z,h2h,Valencia,,2.75
+2027-01-02T14:10:40+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T14:09:04Z,h2h,Draw,,3.2
