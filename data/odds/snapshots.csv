@@ -10074,3 +10074,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-02T12:09:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,,alternate_totals,Under,4.5,1.26
 2027-01-02T12:09:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,,alternate_totals,Under,5.5,1.09
 2027-01-02T12:09:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,,alternate_totals,Under,6.5,1.02
+2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T12:19:33Z,h2h,Levante,,2.7
+2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T12:19:33Z,h2h,Valencia,,2.75
+2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T12:19:33Z,h2h,Draw,,3.2
