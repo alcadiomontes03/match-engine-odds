@@ -9787,3 +9787,148 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-01T19:00:06+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T19:00:06Z,h2h,Everton,,4.7
 2027-01-01T19:00:06+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T19:00:06Z,h2h,Leeds United,,1.83
 2027-01-01T19:00:06+00:00,late,PL,13207f9928ae7f8b9c7649a7cd22d9db,2027-01-01T20:00:00Z,Leeds United,Everton,draftkings,2027-01-01T19:00:06Z,h2h,Draw,,3.45
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,2027-01-02T09:28:29Z,h2h,Brighton and Hove Albion,,1.8
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,2027-01-02T09:28:29Z,h2h,Manchester United,,4.0
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,4.1
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,2027-01-02T09:28:29Z,h2h,Arsenal,,1.15
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,2027-01-02T09:28:29Z,h2h,Ipswich Town,,18.0
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,8.0
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,2027-01-02T09:28:29Z,h2h,Brentford,,1.56
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,2027-01-02T09:28:29Z,h2h,Crystal Palace,,5.75
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,4.3
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,2027-01-02T09:28:29Z,h2h,Coventry City,,11.0
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,2027-01-02T09:28:29Z,h2h,Liverpool,,1.24
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,7.0
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,2027-01-02T09:28:29Z,h2h,Fulham,,4.3
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,2027-01-02T09:28:29Z,h2h,Nottingham Forest,,1.91
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,3.45
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T09:28:29Z,h2h,Hull City,,4.2
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T09:28:29Z,h2h,Sunderland,,2.0
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,2027-01-02T09:28:29Z,h2h,Draw,,3.2
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,0.5,1.01
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,1.5,1.14
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,2.5,1.49
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,3.5,2.2
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,4.5,3.7
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,5.5,6.5
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Over,6.5,13.0
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,0.5,16.0
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,1.5,5.5
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,2.5,2.65
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,3.5,1.67
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,4.5,1.28
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,5.5,1.11
+2027-01-02T09:28:47+00:00,late,PL,463e4b62d1ce56e5db8c960ad4543782,2027-01-02T12:30:00Z,Brighton and Hove Albion,Manchester United,draftkings,,alternate_totals,Under,6.5,1.03
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,0.5,1.01
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,1.5,1.17
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,2.5,1.54
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,3.5,2.35
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,4.5,4.0
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,5.5,7.5
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Over,6.5,14.0
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,0.5,16.0
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,1.5,5.0
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,2.5,2.5
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,3.5,1.61
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,4.5,1.25
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,5.5,1.09
+2027-01-02T09:28:47+00:00,late,PL,b8a1f873d3951ef7d81eac51e422e5e3,2027-01-02T15:00:00Z,Arsenal,Ipswich Town,draftkings,,alternate_totals,Under,6.5,1.02
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,0.5,1.02
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,1.5,1.2
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,2.5,1.67
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,3.5,2.6
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,4.5,4.7
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,5.5,9.0
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Over,6.5,17.0
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,0.5,13.0
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,1.5,4.5
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,2.5,2.25
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,3.5,1.5
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,4.5,1.19
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,5.5,1.06
+2027-01-02T09:28:47+00:00,late,PL,65fb374c9824e5fc73c075002d5bf2d9,2027-01-02T15:00:00Z,Brentford,Crystal Palace,draftkings,,alternate_totals,Under,6.5,1.01
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,1.5,1.09
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,2.5,1.32
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,3.5,1.8
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,4.5,2.8
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,5.5,4.8
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,6.5,8.5
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Over,7.5,15.0
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,1.5,7.5
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,2.5,3.4
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,3.5,2.0
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,4.5,1.44
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,5.5,1.19
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,6.5,1.07
+2027-01-02T09:28:47+00:00,late,PL,0adfaae378e6b3c226a470a9b771409e,2027-01-02T15:00:00Z,Liverpool,Coventry City,draftkings,,alternate_totals,Under,7.5,1.02
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,0.5,1.06
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,1.5,1.36
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,2.5,2.05
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,3.5,3.7
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,4.5,7.0
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Over,5.5,14.0
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,0.5,9.0
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,1.5,3.15
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,2.5,1.77
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,3.5,1.29
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,4.5,1.09
+2027-01-02T09:28:47+00:00,late,PL,cada5c8a52a62c6c13d3afe23ca1b4c5,2027-01-02T15:00:00Z,Nottingham Forest,Fulham,draftkings,,alternate_totals,Under,5.5,1.02
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Over,0.5,1.1
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Over,1.5,1.49
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Over,2.5,2.45
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Over,3.5,4.8
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Over,4.5,10.0
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Under,0.5,7.0
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Under,1.5,2.6
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Under,2.5,1.56
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Under,3.5,1.19
+2027-01-02T09:28:47+00:00,late,PL,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,draftkings,,alternate_totals,Under,4.5,1.05
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,2027-01-02T09:28:22Z,h2h,Atlético Madrid,,1.67
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,2027-01-02T09:28:22Z,h2h,Rayo Vallecano,,5.0
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,2027-01-02T09:28:22Z,h2h,Draw,,4.0
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T09:28:22Z,h2h,Levante,,2.8
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T09:28:22Z,h2h,Valencia,,2.65
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,2027-01-02T09:28:22Z,h2h,Draw,,3.2
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,0.5,1.03
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,1.5,1.24
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,2.5,1.71
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,3.5,2.75
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,4.5,5.25
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,5.5,10.0
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Over,6.5,19.0
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,0.5,12.0
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,1.5,4.2
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,2.5,2.15
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,3.5,1.45
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,4.5,1.17
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,5.5,1.05
+2027-01-02T09:28:47+00:00,late,LaLiga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,draftkings,,alternate_totals,Under,6.5,1.0
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,0.5,1.06
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,1.5,1.37
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,2.5,2.1
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,3.5,3.75
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,4.5,7.5
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Over,5.5,15.0
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,0.5,9.0
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,1.5,3.15
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,2.5,1.74
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,3.5,1.28
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,4.5,1.09
+2027-01-02T09:28:47+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,draftkings,,alternate_totals,Under,5.5,1.02
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,2027-01-02T09:27:52Z,h2h,Brest,,2.85
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,2027-01-02T09:27:52Z,h2h,Marseille,,2.4
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,2027-01-02T09:27:52Z,h2h,Draw,,3.6
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,0.5,1.03
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,1.5,1.21
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,2.5,1.67
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,3.5,2.7
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,4.5,4.8
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,5.5,9.0
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Over,6.5,16.0
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,0.5,12.0
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,1.5,4.3
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,2.5,2.2
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,3.5,1.47
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,4.5,1.18
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,5.5,1.06
+2027-01-02T09:28:47+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,draftkings,,alternate_totals,Under,6.5,1.0
