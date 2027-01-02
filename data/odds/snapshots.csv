@@ -10113,3 +10113,18 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-02T16:31:37+00:00,late,LaLiga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,draftkings,2027-01-02T16:31:08Z,h2h,CA Osasuna,,4.8
 2027-01-02T16:31:37+00:00,late,LaLiga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,draftkings,2027-01-02T16:31:08Z,h2h,Real Sociedad,,1.69
 2027-01-02T16:31:37+00:00,late,LaLiga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,draftkings,2027-01-02T16:31:08Z,h2h,Draw,,4.1
+2027-01-02T17:01:58+00:00,late,LaLiga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,draftkings,2027-01-02T17:01:17Z,h2h,Barcelona,,1.19
+2027-01-02T17:01:58+00:00,late,LaLiga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,draftkings,2027-01-02T17:01:17Z,h2h,Espanyol,,12.0
+2027-01-02T17:01:58+00:00,late,LaLiga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,draftkings,2027-01-02T17:01:17Z,h2h,Draw,,8.0
+2027-01-02T17:01:58+00:00,late,Ligue1,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,draftkings,2027-01-02T17:01:28Z,h2h,AS Monaco,,2.05
+2027-01-02T17:01:58+00:00,late,Ligue1,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,draftkings,2027-01-02T17:01:28Z,h2h,Nice,,3.6
+2027-01-02T17:01:58+00:00,late,Ligue1,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,draftkings,2027-01-02T17:01:28Z,h2h,Draw,,3.65
+2027-01-02T17:01:58+00:00,late,Ligue1,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,draftkings,2027-01-02T17:01:28Z,h2h,Angers,,6.0
+2027-01-02T17:01:58+00:00,late,Ligue1,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,draftkings,2027-01-02T17:01:28Z,h2h,Toulouse,,1.51
+2027-01-02T17:01:58+00:00,late,Ligue1,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,draftkings,2027-01-02T17:01:28Z,h2h,Draw,,4.6
+2027-01-02T17:01:58+00:00,late,Ligue1,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,draftkings,2027-01-02T17:01:28Z,h2h,Auxerre,,5.75
+2027-01-02T17:01:58+00:00,late,Ligue1,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,draftkings,2027-01-02T17:01:28Z,h2h,Lorient,,1.62
+2027-01-02T17:01:58+00:00,late,Ligue1,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,draftkings,2027-01-02T17:01:28Z,h2h,Draw,,3.85
+2027-01-02T17:01:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,2027-01-02T17:01:28Z,h2h,Rennes,,1.95
+2027-01-02T17:01:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,2027-01-02T17:01:28Z,h2h,Troyes,,3.5
+2027-01-02T17:01:58+00:00,late,Ligue1,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,draftkings,2027-01-02T17:01:28Z,h2h,Draw,,3.9
