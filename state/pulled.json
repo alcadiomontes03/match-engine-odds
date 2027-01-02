@@ -19,16 +19,6 @@
   "side": "2026-12-19T09:38:38+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "071f9e0e91b0a046d4ea64ceb0634310": {
-  "away": "Hull City",
-  "commence": "2026-12-19T15:00:00Z",
-  "comp": "PL",
-  "home": "Manchester City",
-  "late": "2026-12-19T13:59:48+00:00",
-  "late_final": true,
-  "side": "2026-12-19T08:38:08+00:00",
-  "weekly": "2026-12-15T08:21:08+00:00"
- },
  "0adfaae378e6b3c226a470a9b771409e": {
   "away": "Coventry City",
   "commence": "2027-01-02T15:00:00Z",
@@ -292,16 +282,6 @@
   "late_final": true,
   "side": "2027-01-02T09:28:47+00:00",
   "weekly": "2026-12-28T19:02:18+00:00"
- },
- "66284619d2539becc21eabc92bcfdc67": {
-  "away": "Fulham",
-  "commence": "2026-12-19T15:00:00Z",
-  "comp": "PL",
-  "home": "Leeds United",
-  "late": "2026-12-19T13:59:48+00:00",
-  "late_final": true,
-  "side": "2026-12-19T08:38:08+00:00",
-  "weekly": "2026-12-15T08:21:08+00:00"
  },
  "66cb0f1b125af7ca4659af3183762b24": {
   "away": "Arsenal",
@@ -603,11 +583,13 @@
   "commence": "2027-01-02T16:00:00Z",
   "comp": "Ligue1",
   "home": "Brest",
-  "late": "2027-01-02T13:00:18+00:00",
+  "late": "2027-01-02T15:01:00+00:00",
   "late_cp": [
    480,
-   180
+   180,
+   65
   ],
+  "late_final": true,
   "side": "2027-01-02T09:28:47+00:00",
   "weekly": "2026-12-28T19:02:18+00:00"
  },
@@ -700,16 +682,6 @@
   "home": "Deportivo La Coru\u00f1a",
   "late": "2026-12-20T18:57:57+00:00",
   "late_final": true,
-  "weekly": "2026-12-15T08:21:08+00:00"
- },
- "f5e520d67f4c776f3b24ba967e835d4c": {
-  "away": "Coventry City",
-  "commence": "2026-12-19T15:00:00Z",
-  "comp": "PL",
-  "home": "Bournemouth",
-  "late": "2026-12-19T13:59:48+00:00",
-  "late_final": true,
-  "side": "2026-12-19T08:38:08+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
  "f75d58e41afc77de7f5e1fbf892a579d": {
