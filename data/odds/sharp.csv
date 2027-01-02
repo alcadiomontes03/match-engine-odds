@@ -2267,3 +2267,6 @@ pulled_at,kind,comp,event_id,commence,home,away,bookmaker,book_last_update,marke
 2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,pinnacle,2027-01-02T12:19:47Z,h2h,Levante,,2.78
 2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,pinnacle,2027-01-02T12:19:47Z,h2h,Valencia,,2.8
 2027-01-02T12:20:07+00:00,late,LaLiga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,pinnacle,2027-01-02T12:19:47Z,h2h,Draw,,3.25
+2027-01-02T13:00:18+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,pinnacle,2027-01-02T13:00:16Z,h2h,Brest,,2.9
+2027-01-02T13:00:18+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,pinnacle,2027-01-02T13:00:16Z,h2h,Marseille,,2.45
+2027-01-02T13:00:18+00:00,late,Ligue1,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,pinnacle,2027-01-02T13:00:16Z,h2h,Draw,,3.67
