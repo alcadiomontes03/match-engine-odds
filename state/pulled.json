@@ -9,16 +9,6 @@
   "side": "2026-12-20T10:34:53+00:00",
   "weekly": "2026-12-15T08:21:08+00:00"
  },
- "031ed5df797e224f00ff459e454c7013": {
-  "away": "Villarreal",
-  "commence": "2026-12-19T17:30:00Z",
-  "comp": "LaLiga",
-  "home": "CA Osasuna",
-  "late": "2026-12-19T16:30:51+00:00",
-  "late_final": true,
-  "side": "2026-12-19T09:38:38+00:00",
-  "weekly": "2026-12-15T08:21:08+00:00"
- },
  "0adfaae378e6b3c226a470a9b771409e": {
   "away": "Coventry City",
   "commence": "2027-01-02T15:00:00Z",
@@ -303,16 +293,6 @@
   "late_final": true,
   "weekly": "2026-12-21T19:28:57+00:00"
  },
- "6a21bda9a4928a268d1cf1c325cc4c2e": {
-  "away": "Tottenham Hotspur",
-  "commence": "2026-12-19T17:30:00Z",
-  "comp": "PL",
-  "home": "Liverpool",
-  "late": "2026-12-19T16:30:51+00:00",
-  "late_final": true,
-  "side": "2026-12-19T09:38:38+00:00",
-  "weekly": "2026-12-15T08:21:08+00:00"
- },
  "6c6e37e9f543534624f7d133c221021f": {
   "away": "Deportivo La Coru\u00f1a",
   "commence": "2027-01-03T20:00:00Z",
@@ -390,16 +370,6 @@
   "weekly": "2026-12-28T19:02:18+00:00"
  },
  "9718f9ea901236855faf57f77a0bd5b3": {},
- "97932228df42d4a81f22f3863058756c": {
-  "away": "Borussia Dortmund",
-  "commence": "2026-12-19T17:30:00Z",
-  "comp": "Bundesliga",
-  "home": "RB Leipzig",
-  "late": "2026-12-19T16:30:51+00:00",
-  "late_final": true,
-  "side": "2026-12-19T09:38:38+00:00",
-  "weekly": "2026-12-15T08:21:08+00:00"
- },
  "98c1ced08a0ac8a0b3456f9d863eaae4": {
   "away": "Strasbourg",
   "commence": "2027-01-03T16:15:00Z",
